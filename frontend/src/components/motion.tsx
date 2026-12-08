@@ -151,3 +151,52 @@ export function Bracket({ lines, className = "" }: { lines: ReactNode[]; classNa
     </div>
   );
 }
+
+/**
+ * Headline that rises word by word out of a clipping mask when first seen.
+ * Every heading on the site uses this so the entrance feels the same everywhere.
+ */
+export function RevealText({
+  text,
+  as: Tag = "span",
+  className,
+  delay = 0,
+  id,
+}: {
+  text: string;
+  as?: ElementType;
+  className?: string;
+  delay?: number;
+  id?: string;
+}) {
+  const ref = useRef<HTMLElement>(null);
+  const [shown, setShown] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (e.isIntersecting) {
+          setShown(true);
+          io.disconnect();
+        }
+      },
+      { threshold: 0.2 },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
+  const words = text.split(" ");
+  return (
+    <Tag ref={ref} id={id} className={`${className ?? ""} reveal-text ${shown ? "shown" : ""}`} aria-label={text}>
+      {words.map((w, i) => (
+        <span className="rt-mask" key={i} aria-hidden>
+          <span className="rt-word" style={{ transitionDelay: `${delay + i * 60}ms` }}>
+            {w}
+          </span>
+          {i < words.length - 1 ? " " : ""}
+        </span>
+      ))}
+    </Tag>
+  );
+}

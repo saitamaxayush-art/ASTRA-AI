@@ -5,7 +5,7 @@ import { api } from "../api/client";
 import { useDataMode, useDemoScenes, useMethods, usePreview, useReducedMotion, useResults } from "../api/hooks";
 import type { RegionResponse } from "../api/types";
 import { FrameBadge, FrameImg, Skeleton, ErrorState } from "../components/ui";
-import { Bracket, CountUp, Scramble } from "../components/motion";
+import { Bracket, CountUp, RevealText, Scramble } from "../components/motion";
 import { decodeKelvin, rmse, type KelvinImage } from "../sample/compute";
 import { fmt, methodLabel, overallFromSummary, utcDate, utcTime, gtMatch, FULL_DISK } from "../lib/format";
 import "../styles/home.css";
@@ -95,14 +95,18 @@ function Hero({ reduced }: { reduced: boolean }) {
         ]}
       />
       <div className="hero-copy wrap">
-        <span className="hud-tag">
+        <span className="hud-tag" data-reveal>
           <span>Project</span>
           <span>ASTRA</span>
         </span>
-        <h1 id="hero-h" className="display h1 hero-title">
-          ASTRA rebuilds the satellite frames between two real scans
-        </h1>
-        <div className="hero-actions">
+        <RevealText
+          as="h1"
+          id="hero-h"
+          className="display h1 hero-title"
+          text="ASTRA rebuilds the satellite frames between two real scans"
+          delay={350}
+        />
+        <div className="hero-actions" data-reveal style={{ transitionDelay: "1100ms" }}>
           <Link to="/studio" className="btn-bracket">
             Open the Studio
           </Link>
@@ -377,12 +381,8 @@ export default function Home() {
       <section className="sec" aria-labelledby="gap-h">
         <div className="wrap gap-grid">
           <div className="gap-text">
-            <span className="hud" data-reveal>
-              [ 01 ] The gap
-            </span>
-            <h2 id="gap-h" className="display h2" data-reveal>
-              Between two scans, the clouds keep moving
-            </h2>
+            <Scramble as="span" className="hud" text="[ 01 ] THE GAP" />
+            <RevealText as="h2" id="gap-h" className="display h2" text="Between two scans, the clouds keep moving" />
             <p className="lede" data-reveal>
               GOES-16 photographs the full disk every ten minutes. Drag through the gap: the left frame is the simplest
               guess, a straight blend of the two scans. At each tick a real scan was taken, so you can see where the
@@ -422,10 +422,8 @@ export default function Home() {
       <section className="sec" aria-labelledby="how-h">
         <div className="wrap">
           <div className="sec-label">
-            <h2 id="how-h" className="display h2" data-reveal>
-              How ASTRA fills the gap
-            </h2>
-            <span className="hud">[ 02 ] Method</span>
+            <RevealText as="h2" id="how-h" className="display h2" text="How ASTRA fills the gap" />
+            <Scramble as="span" className="hud" text="[ 02 ] METHOD" />
           </div>
           <HowItWorks region={region.data} />
         </div>
@@ -434,10 +432,8 @@ export default function Home() {
       <section className="sec" aria-labelledby="eff-h">
         <div className="wrap">
           <div className="sec-label">
-            <h2 id="eff-h" className="display h2" data-reveal>
-              Measured on days it never saw
-            </h2>
-            <span className="hud">[ 03 ] Effectiveness</span>
+            <RevealText as="h2" id="eff-h" className="display h2" text="Measured on days it never saw" />
+            <Scramble as="span" className="hud" text="[ 03 ] EFFECTIVENESS" />
           </div>
           <Effectiveness />
         </div>
@@ -447,7 +443,7 @@ export default function Home() {
         <div className="wrap cta-inner">
           <Bracket lines={["Next step", "Pick a day, draw a region, run the models"]} />
           <Link to="/studio" className="cta-link" data-reveal>
-            <span className="display">Open the Studio</span>
+            <RevealText className="display" text="Open the Studio" />
             <span className="cta-arrow" aria-hidden>
               →
             </span>

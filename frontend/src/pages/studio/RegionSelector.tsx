@@ -114,7 +114,7 @@ export function RegionSelector({
   const w = bbox ? bbox[3] - bbox[1] : 0;
 
   return (
-    <div className="region">
+    <div className="region frame-panel">
       <div className="region-head">
         <div className="row">
           <FrameBadge kind="observed" />
@@ -153,6 +153,13 @@ export function RegionSelector({
                 {w} × {h} px
               </span>
             </div>
+          )}
+          <span className="graticule" aria-hidden />
+          {hover && !locked && (
+            <>
+              <span className="xh xh-v" style={{ left: pct(hover.x) }} aria-hidden />
+              <span className="xh xh-h" style={{ top: pct(hover.y) }} aria-hidden />
+            </>
           )}
           {hover && !drag && (
             <span className="cursor-read num" style={{ left: pct(hover.x), top: pct(hover.y) }} aria-hidden>

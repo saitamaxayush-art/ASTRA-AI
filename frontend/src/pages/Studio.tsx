@@ -8,6 +8,7 @@ import type { BBox, ReconstructRequest, ReconstructResponse, RegionResponse, Sce
 import { ErrorState, FrameBadge, FrameImg, Notice, Skeleton } from "../components/ui";
 import { fmtT, methodLabel, minutesBetween, tValuesFor, tValuesForGroundTruth, utcDate, utcTime } from "../lib/format";
 import { RegionSelector } from "./studio/RegionSelector";
+import { MissionBar } from "./studio/MissionBar";
 import { Viewer } from "./studio/Viewer";
 import { AnalysisDrawer } from "./studio/AnalysisDrawer";
 import "../styles/studio.css";
@@ -298,16 +299,13 @@ export default function Studio() {
           </header>
 
           {isSample && (
-            <div className="sample-strip" role="status">
+            <div className="sample-chip" role="status" title="No backend found. This run is locked to the one request recorded from the backend: 5 Jan 2024, scans 0 to 3, a 256 × 256 px crop, frames at the two held-back scans.">
               <span className="badge neutral">SAMPLE</span>
-              <p className="small">
-                No backend found. This run is locked to the one request recorded from the backend: 5 Jan 2024, scans
-                0 to 3, a 256 × 256 px crop, frames at the two held-back scans.
-              </p>
+              <span className="hud">Locked to the recorded run</span>
             </div>
           )}
 
-          <div className="step">
+          <div className="step" data-reveal style={{ transitionDelay: "80ms" }}>
             <h2 className="step-h">
               <span className="num">1</span> Scene
             </h2>
@@ -330,7 +328,7 @@ export default function Studio() {
           </div>
 
           {scene && (
-            <div className="step">
+            <div className="step" data-reveal>
               <h2 className="step-h">
                 <span className="num">2</span> Scans
               </h2>
@@ -347,7 +345,7 @@ export default function Studio() {
             </div>
           )}
 
-          <div className="step">
+          <div className="step" data-reveal>
             <h2 className="step-h">
               <span className="num">3</span> Methods
             </h2>
@@ -382,7 +380,7 @@ export default function Studio() {
             </ul>
           </div>
 
-          <div className="step">
+          <div className="step" data-reveal>
             <h2 className="step-h">
               <span className="num">4</span> Frames in between
             </h2>
@@ -418,6 +416,15 @@ export default function Studio() {
 
         {/* -------- work area -------- */}
         <section className="work" aria-label="Region and results" aria-busy={run.status === "running"}>
+          <MissionBar
+            stage={run.status === "running" ? 1 : run.status === "done" && !editing ? 2 : 0}
+            scene={scene}
+            t0={t0}
+            t1={t1}
+            bbox={bbox}
+            methods={selMethods.length}
+            frames={tValues.length}
+          />
           {run.status === "error" && (
             <Notice tone="error" title={run.stage === "offline" ? "Backend offline" : "The backend rejected this run"}>
               <p>{run.error}</p>
@@ -431,13 +438,25 @@ export default function Studio() {
           )}
 
           {run.status === "running" && (
-            <div className="running">
+            <div className="running frame-panel">
               <div className="scanbar" aria-hidden />
-              <p>{run.stage}</p>
+              <ol className="run-steps">
+                {["Crop the observed scans", "Reconstruct the frames", "Score against real scans"].map((t, i) => {
+                  const state = !run.region ? (i === 0 ? "now" : "next") : i === 0 ? "done" : i === 1 ? "now" : "next";
+                  return (
+                    <li key={t} className={state}>
+                      <span className="num">{String(i + 1).padStart(2, "0")}</span>
+                      <span>{t}</span>
+                      <span className="hud">{state === "done" ? "done" : state === "now" ? "working" : "waiting"}</span>
+                    </li>
+                  );
+                })}
+              </ol>
+              <p className="hud">{run.stage}</p>
               {run.region && (
                 <div className="running-frames">
-                  {[run.region.t0, ...run.region.ground_truths, run.region.t1].map((f) => (
-                    <figure key={f.scene_scan_index}>
+                  {[run.region.t0, ...run.region.ground_truths, run.region.t1].map((f, i) => (
+                    <figure key={f.scene_scan_index} style={{ animationDelay: `${i * 90}ms` }}>
                       <FrameImg src={f.image} alt={`Observed scan ${utcTime(f.timestamp_start)}`} />
                       <figcaption className="small">
                         <FrameBadge kind="observed" /> {utcTime(f.timestamp_start)}
@@ -465,7 +484,7 @@ export default function Studio() {
           )}
 
           {run.status === "done" && !editing && run.region && run.recon && run.request && (
-            <div className="results-area">
+            <div className="results-area" key={`${viewMethod}-done`}>
               <div className="results-head">
                 <div>
                   <h2 className="h3">

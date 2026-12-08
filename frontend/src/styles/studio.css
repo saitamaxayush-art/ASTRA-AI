@@ -763,3 +763,241 @@
 .stage-view.mode-side {
   max-width: min(100%, calc(2 * (100vh - 330px)));
 }
+
+/* ---------- Studio polish: mission bar, panels, motion ---------- */
+.sample-chip {
+  display: inline-flex;
+  gap: 0.6rem;
+  align-items: center;
+  margin-top: 0.9rem;
+  padding: 0.35rem 0.6rem;
+  border: 1px dashed color-mix(in srgb, var(--accent) 55%, transparent);
+  background: color-mix(in srgb, var(--accent) 7%, transparent);
+}
+.step {
+  padding: 1rem 1rem 1.1rem;
+  margin-top: 0.9rem;
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--panel) 85%, transparent);
+  transition: border-color 0.4s var(--ease);
+}
+.step:hover {
+  border-color: var(--line-strong);
+}
+.step-h {
+  margin-bottom: 0.8rem;
+}
+.step-h .num {
+  background: var(--accent);
+  color: #0e1114;
+  border-color: var(--accent);
+  font-weight: 600;
+}
+.setup {
+  scrollbar-gutter: stable;
+}
+.run-row {
+  background: linear-gradient(transparent, var(--bg) 35%);
+}
+.btn.run {
+  --b: var(--accent);
+  color: #0e1114;
+  min-height: 46px;
+  flex: 1;
+}
+.btn.run:hover:not(:disabled) {
+  --b: var(--ink);
+}
+
+.mission {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.4rem;
+  align-items: center;
+  padding: 0.7rem 1rem;
+  margin-bottom: 1rem;
+}
+.stages {
+  list-style: none;
+  display: flex;
+  gap: 0.2rem;
+  margin: 0;
+  padding: 0;
+  font-family: var(--mono);
+  font-size: var(--step--2);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.stages li {
+  display: flex;
+  gap: 0.45rem;
+  align-items: center;
+  padding: 0.3rem 0.6rem;
+  color: var(--faint);
+  border: 1px solid transparent;
+  transition: color 0.4s var(--ease), border-color 0.4s, background-color 0.4s;
+}
+.stages li.done {
+  color: var(--muted);
+}
+.stages li.now {
+  color: #0e1114;
+  background: var(--accent);
+}
+.readout {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 1.6rem;
+  justify-content: flex-end;
+}
+.readout > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.05rem;
+}
+.readout dt {
+  line-height: 1.2;
+}
+.readout dd {
+  margin: 0;
+  font-size: var(--step--1);
+  animation: tick 0.5s var(--ease);
+}
+@keyframes tick {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+}
+
+.region {
+  padding: 1rem;
+}
+.disk .graticule {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, transparent 0 24.6%, rgba(233, 231, 226, 0.12) 24.7%, transparent 25%),
+    radial-gradient(circle, transparent 0 49.6%, rgba(233, 231, 226, 0.12) 49.7%, transparent 50%),
+    linear-gradient(rgba(233, 231, 226, 0.1) 1px, transparent 1px) 50% 50% / 100% 25%,
+    linear-gradient(90deg, rgba(233, 231, 226, 0.1) 1px, transparent 1px) 50% 50% / 25% 100%;
+  mix-blend-mode: screen;
+}
+.xh {
+  position: absolute;
+  pointer-events: none;
+  background: color-mix(in srgb, var(--accent) 60%, transparent);
+}
+.xh-v {
+  top: 0;
+  bottom: 0;
+  width: 1px;
+}
+.xh-h {
+  left: 0;
+  right: 0;
+  height: 1px;
+}
+.box {
+  transition: box-shadow 0.4s var(--ease);
+  animation: box-in 0.6s var(--ease);
+}
+@keyframes box-in {
+  from {
+    opacity: 0;
+    transform: scale(1.4);
+  }
+}
+
+.running {
+  padding: 1.4rem;
+}
+.run-steps {
+  list-style: none;
+  margin: 0 0 1rem;
+  padding: 0;
+}
+.run-steps li {
+  display: grid;
+  grid-template-columns: 2.4rem 1fr auto;
+  gap: 0.6rem;
+  align-items: center;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--faint);
+  transition: color 0.4s;
+}
+.run-steps li.now {
+  color: var(--ink);
+}
+.run-steps li.done {
+  color: var(--muted);
+}
+.run-steps li.now .hud {
+  color: var(--accent);
+  animation: blink 1.2s steps(2) infinite;
+}
+.running-frames figure {
+  animation: rise 0.7s var(--ease) both;
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+.results-area {
+  animation: rise 0.8s var(--ease) both;
+}
+.results-area .viewer {
+  animation: rise 0.8s var(--ease) 0.08s both;
+}
+.drawer {
+  border: 1px solid var(--line-strong);
+  border-radius: 0;
+  background: color-mix(in srgb, var(--panel) 90%, transparent);
+}
+.timeline {
+  border-radius: 0;
+  border-color: var(--line-strong);
+}
+.stage-view .pane-img {
+  transition: border-color 0.4s var(--ease), box-shadow 0.6s var(--ease);
+}
+.stage-view .pane.reconstructed .pane-img {
+  box-shadow: 0 0 50px -18px color-mix(in srgb, var(--recon) 55%, transparent);
+}
+.pane-img img,
+.pane-img .img-missing {
+  animation: develop2 0.55s var(--ease);
+}
+@keyframes develop2 {
+  from {
+    opacity: 0.2;
+    filter: blur(3px);
+  }
+}
+.scene-item {
+  transition: background-color 0.3s var(--ease), box-shadow 0.4s var(--ease);
+}
+.method {
+  transition: border-color 0.3s var(--ease), background-color 0.3s var(--ease);
+}
+@media (max-width: 1100px) {
+  .mission {
+    grid-template-columns: 1fr;
+  }
+  .readout {
+    justify-content: flex-start;
+  }
+}
+.mission {
+  position: sticky;
+  top: calc(var(--header-h) + 0.4rem);
+  z-index: 8;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(8px);
+}

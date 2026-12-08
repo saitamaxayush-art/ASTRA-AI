@@ -42,7 +42,7 @@
   padding-bottom: 2.2rem;
 }
 .hero-title {
-  margin-top: 1rem;
+  margin-top: 1.1rem;
   max-width: 13ch;
   font-size: clamp(2.6rem, 1.4rem + 4.6vw, 6rem);
 }
