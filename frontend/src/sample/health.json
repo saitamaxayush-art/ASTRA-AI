@@ -1,0 +1,142 @@
+{
+  "_recorded_from": {
+    "command": "GET http://127.0.0.1:8000/health",
+    "recorded_at": "2026-12-08T11:24:51.273512+00:00"
+  },
+  "status": "ok",
+  "data_loaded": true,
+  "num_scenes": 45,
+  "device": "cuda",
+  "astra_device_env": "cuda",
+  "gpu_available": true,
+  "gpu_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "quality_summary": {
+    "ok": 519,
+    "ok_masked": 8,
+    "bad_pixels": 0,
+    "dropout": 7
+  },
+  "models_loaded": [
+    {
+      "id": "linear",
+      "name": "linear",
+      "description": "Linear pixel cross-dissolve between T0 and T1 in Kelvin.",
+      "kind": "baseline",
+      "status": "ready",
+      "notes": "Native resolution, no motion compensation."
+    },
+    {
+      "id": "farneback",
+      "name": "farneback",
+      "description": "Classical Farneback dense optical flow + forward warp in Kelvin.",
+      "kind": "classical",
+      "status": "ready",
+      "notes": "Computes flow on jointly normalized 8-bit view, warps native float32 Kelvin T0."
+    },
+    {
+      "id": "raft",
+      "name": "raft",
+      "description": "Pretrained torchvision raft_small optical flow + forward warp in Kelvin.",
+      "kind": "pretrained",
+      "status": "ready",
+      "notes": "Downscales internally if max(H, W) > 1024 and reports downscaling in metadata."
+    },
+    {
+      "id": "raft_refined",
+      "name": "raft_refined",
+      "description": "RAFT optical flow warp followed by trained PatchRefinementUNet.",
+      "kind": "trained",
+      "status": "legacy",
+      "notes": "trained on per-scan-normalized 8-bit data; normalization constants not stored; not compatible with Kelvin crops."
+    },
+    {
+      "id": "direct_synthesis",
+      "name": "direct_synthesis",
+      "description": "DirectSynthesisUNet conditioned on T0, T1, and Farneback flow.",
+      "kind": "trained",
+      "status": "legacy",
+      "notes": "trained on per-scan-normalized 8-bit data; normalization constants not stored; not compatible with Kelvin crops."
+    },
+    {
+      "id": "rife",
+      "name": "rife",
+      "description": "Pretrained Practical-RIFE v4.25 video frame interpolation in Kelvin (fp32).",
+      "kind": "pretrained",
+      "status": "ready",
+      "notes": "Loaded Practical-RIFE v4.25 (flownet.pkl) in fp32 on cuda; fixed range 170.0-340.0 K, pad multiple 64."
+    },
+    {
+      "id": "rife_astra",
+      "name": "rife_astra",
+      "description": "Fine-tuned Practical-RIFE v4.25 on 31 GOES-16 Kelvin training days (student-only, fp32).",
+      "kind": "trained",
+      "status": "ready",
+      "notes": "Fine-tuned RIFE v4.25 (step 13000, val_rmse=2.866 K, 31 training days); range 170.0-340.0 K on cuda.",
+      "rife_version": "4.25",
+      "normalization": {
+        "kelvin_min": 170.0,
+        "kelvin_max": 340.0,
+        "kelvin_span": 170.0
+      },
+      "training_days": 31,
+      "checkpoint_step": 13000,
+      "best_val_rmse_k": 2.8658474745922033,
+      "training_config": {
+        "experiment_name": "rife_ft_v425",
+        "rife": {
+          "version": "4.25",
+          "repo_dir": "ml/third_party/rife",
+          "weights_dir": "ml/third_party/rife/train_log",
+          "kelvin_min": 170.0,
+          "kelvin_max": 340.0,
+          "kelvin_span": 170.0,
+          "pad_multiple": 64,
+          "scale": 1.0
+        },
+        "data": {
+          "train_cache": "ml/cache/train",
+          "val_cache": "ml/cache/val",
+          "crop_size": 256,
+          "min_gap_min": 20,
+          "max_gap_min": 60,
+          "val_samples": 64,
+          "seed": 42
+        },
+        "train": {
+          "batch_size": 8,
+          "grad_accum_steps": 2,
+          "lr": 2e-05,
+          "weight_decay": 0.0001,
+          "warmup_steps": 200,
+          "max_steps": 20000,
+          "eval_every": 1000,
+          "log_every": 20,
+          "patience_evals": 8,
+          "use_bf16": true
+        },
+        "loss": {
+          "l1_weight": 1.0,
+          "lap_weight": 0.5,
+          "ssim_weight": 0.1
+        }
+      }
+    }
+  ],
+  "checkpoints_loaded": {
+    "best_refinement_model": true,
+    "best_direct_synthesis_model": true,
+    "note": "Existing checkpoints are marked legacy (8-bit normalized); ready methods are linear, farneback, raft."
+  },
+  "ready_methods": [
+    "linear",
+    "farneback",
+    "raft",
+    "rife",
+    "rife_astra"
+  ],
+  "cache_status": {
+    "in_memory_entries": 33,
+    "demo_cache_ready": true,
+    "demo_cache_entries": 30
+  }
+}

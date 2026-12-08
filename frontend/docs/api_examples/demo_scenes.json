@@ -1,0 +1,65 @@
+{
+  "_recorded_from": {
+    "command": "GET http://127.0.0.1:8000/demo-scenes",
+    "recorded_at": "2026-12-08T11:24:51.273512+00:00"
+  },
+  "note": "illustrative, not an evaluation",
+  "methods": [
+    "linear",
+    "farneback",
+    "raft",
+    "rife",
+    "rife_astra"
+  ],
+  "t_values": [
+    0.3333333333333333,
+    0.6666666666666666
+  ],
+  "scenes": [
+    {
+      "scene_category": "calm",
+      "scene_id": "2024-10-05_09__to__2024-10-05_10",
+      "t0_scan": 0,
+      "t1_scan": 3,
+      "bbox": [
+        1512,
+        2024,
+        2024,
+        2536
+      ],
+      "mean_motion_px": 2.45,
+      "farneback_mse_t13": 6.033,
+      "note": "illustrative, not an evaluation"
+    },
+    {
+      "scene_category": "fast",
+      "scene_id": "2024-01-05_00__to__2024-01-05_01",
+      "t0_scan": 0,
+      "t1_scan": 3,
+      "bbox": [
+        2536,
+        3048,
+        3048,
+        3560
+      ],
+      "mean_motion_px": 9.503,
+      "farneback_mse_t13": 13.113,
+      "note": "illustrative, not an evaluation"
+    },
+    {
+      "scene_category": "hard",
+      "scene_id": "2024-11-05_18__to__2024-11-05_19",
+      "t0_scan": 0,
+      "t1_scan": 3,
+      "bbox": [
+        3048,
+        3048,
+        3560,
+        3560
+      ],
+      "mean_motion_px": 6.628,
+      "farneback_mse_t13": 48.723,
+      "note": "illustrative, not an evaluation"
+    }
+  ]
+}

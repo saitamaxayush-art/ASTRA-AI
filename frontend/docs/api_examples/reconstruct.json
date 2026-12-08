@@ -1,0 +1,287 @@
+{
+  "_recorded_from": {
+    "command": "POST http://127.0.0.1:8000/reconstruct body={\"scene_id\": \"2024-01-05_00__to__2024-01-05_01\", \"t0_scan\": 0, \"t1_scan\": 3, \"bbox\": [2624, 2048, 2880, 2304], \"methods\": [\"linear\", \"farneback\", \"rife_astra\"], \"t_values\": [0.333333], \"include_png\": true}",
+    "recorded_at": "2026-12-08T11:24:51.273512+00:00"
+  },
+  "scene_id": "2024-01-05_00__to__2024-01-05_01",
+  "t0_scan": 0,
+  "t1_scan": 3,
+  "bbox": [
+    2624,
+    2048,
+    2880,
+    2304
+  ],
+  "bbox_size": [
+    256,
+    256
+  ],
+  "region_size": [
+    256,
+    256
+  ],
+  "n_pixels": 65536,
+  "units": "K",
+  "data_range_kelvin": 170.0,
+  "results": [
+    {
+      "kind": "reconstructed",
+      "method": "linear",
+      "model_version": "1.0",
+      "t": 0.333333,
+      "cached": true,
+      "min_kelvin": 266.913330078125,
+      "max_kelvin": 293.41998291015625,
+      "method_metadata": {
+        "downscaled": false,
+        "native_shape": [
+          256,
+          256
+        ]
+      },
+      "ground_truth_matched": {
+        "kind": "observed",
+        "scene_scan_index": 1,
+        "timestamp_start": "2024-01-05T00:10:18.7Z",
+        "true_t": 0.3333333333333333
+      },
+      "metrics": {
+        "mse": 5.3831285322362135,
+        "rmse": 2.3201570059451178,
+        "mae": 1.4323727134615183,
+        "psnr_db": 37.29863093226107,
+        "ssim": 0.9115502238273621,
+        "cold_pixel_rmse": null,
+        "cold_pixels_count": 0,
+        "cold_pixel_threshold_k": 235.0,
+        "n_pixels": 65536,
+        "units": "K",
+        "data_range_kelvin": 170.0
+      },
+      "confidence": {
+        "label": "heuristic",
+        "method": "forward_backward_flow_consistency",
+        "mean": 0.7574772238731384,
+        "min": 0.09320059418678284,
+        "max": 1.0,
+        "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAIAAADTED...[truncated_base64]",
+        "display_mapping": {
+          "min": 0.0,
+          "max": 1.0,
+          "colormap": "viridis"
+        }
+      },
+      "residual": {
+        "units": "K",
+        "min_error_k": 0.0,
+        "max_error_k": 19.709991455078125,
+        "mean_error_k": 1.432372808456421,
+        "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAIAAADTED...[truncated_base64]",
+        "display_mapping": {
+          "min_k": 0.0,
+          "max_k": 19.709991455078125,
+          "colormap": "turbo"
+        }
+      },
+      "spearman_confidence_error": -0.6521650626603737,
+      "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAAAAAB5Gf...[truncated_base64]",
+      "display_mapping": {
+        "min_k": 170.0,
+        "max_k": 340.0,
+        "inverted": true,
+        "note": "cold=bright display only"
+      }
+    },
+    {
+      "kind": "reconstructed",
+      "method": "farneback",
+      "model_version": "1.0",
+      "t": 0.333333,
+      "cached": true,
+      "min_kelvin": 266.83233642578125,
+      "max_kelvin": 293.42578125,
+      "method_metadata": {
+        "downscaled": false,
+        "native_shape": [
+          256,
+          256
+        ]
+      },
+      "ground_truth_matched": {
+        "kind": "observed",
+        "scene_scan_index": 1,
+        "timestamp_start": "2024-01-05T00:10:18.7Z",
+        "true_t": 0.3333333333333333
+      },
+      "metrics": {
+        "mse": 3.244646030759114,
+        "rmse": 1.8012901017768108,
+        "mae": 1.1181131838820875,
+        "psnr_db": 39.497305176673294,
+        "ssim": 0.9561342000961304,
+        "cold_pixel_rmse": null,
+        "cold_pixels_count": 0,
+        "cold_pixel_threshold_k": 235.0,
+        "n_pixels": 65536,
+        "units": "K",
+        "data_range_kelvin": 170.0
+      },
+      "confidence": {
+        "label": "heuristic",
+        "method": "forward_backward_flow_consistency",
+        "mean": 0.8302146792411804,
+        "min": 0.16552653908729553,
+        "max": 1.0,
+        "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAIAAADTED...[truncated_base64]",
+        "display_mapping": {
+          "min": 0.0,
+          "max": 1.0,
+          "colormap": "viridis"
+        }
+      },
+      "residual": {
+        "units": "K",
+        "min_error_k": 0.0,
+        "max_error_k": 14.44708251953125,
+        "mean_error_k": 1.1181132793426514,
+        "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAIAAADTED...[truncated_base64]",
+        "display_mapping": {
+          "min_k": 0.0,
+          "max_k": 14.44708251953125,
+          "colormap": "turbo"
+        }
+      },
+      "spearman_confidence_error": -0.6074026614579774,
+      "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAAAAAB5Gf...[truncated_base64]",
+      "display_mapping": {
+        "min_k": 170.0,
+        "max_k": 340.0,
+        "inverted": true,
+        "note": "cold=bright display only"
+      }
+    },
+    {
+      "kind": "reconstructed",
+      "method": "rife_astra",
+      "model_version": "rife-astra-v4.25-step13000",
+      "t": 0.333333,
+      "cached": true,
+      "min_kelvin": 266.92840576171875,
+      "max_kelvin": 293.4176940917969,
+      "method_metadata": {
+        "downscaled": false,
+        "native_shape": [
+          256,
+          256
+        ],
+        "padded_shape": [
+          256,
+          256
+        ],
+        "device": "cuda",
+        "dtype": "float32",
+        "rife_version": "4.25",
+        "normalization": {
+          "kelvin_min": 170.0,
+          "kelvin_max": 340.0,
+          "kelvin_span": 170.0
+        },
+        "training_days": 31,
+        "checkpoint_step": 13000,
+        "best_val_rmse_k": 2.8658474745922033,
+        "training_config": {
+          "experiment_name": "rife_ft_v425",
+          "rife": {
+            "version": "4.25",
+            "repo_dir": "ml/third_party/rife",
+            "weights_dir": "ml/third_party/rife/train_log",
+            "kelvin_min": 170.0,
+            "kelvin_max": 340.0,
+            "kelvin_span": 170.0,
+            "pad_multiple": 64,
+            "scale": 1.0
+          },
+          "data": {
+            "train_cache": "ml/cache/train",
+            "val_cache": "ml/cache/val",
+            "crop_size": 256,
+            "min_gap_min": 20,
+            "max_gap_min": 60,
+            "val_samples": 64,
+            "seed": 42
+          },
+          "train": {
+            "batch_size": 8,
+            "grad_accum_steps": 2,
+            "lr": 2e-05,
+            "weight_decay": 0.0001,
+            "warmup_steps": 200,
+            "max_steps": 20000,
+            "eval_every": 1000,
+            "log_every": 20,
+            "patience_evals": 8,
+            "use_bf16": true
+          },
+          "loss": {
+            "l1_weight": 1.0,
+            "lap_weight": 0.5,
+            "ssim_weight": 0.1
+          }
+        }
+      },
+      "ground_truth_matched": {
+        "kind": "observed",
+        "scene_scan_index": 1,
+        "timestamp_start": "2024-01-05T00:10:18.7Z",
+        "true_t": 0.3333333333333333
+      },
+      "metrics": {
+        "mse": 1.8388764562027546,
+        "rmse": 1.3560517896462343,
+        "mae": 0.8482156475074589,
+        "psnr_db": 41.96345290349218,
+        "ssim": 0.9683612585067749,
+        "cold_pixel_rmse": null,
+        "cold_pixels_count": 0,
+        "cold_pixel_threshold_k": 235.0,
+        "n_pixels": 65536,
+        "units": "K",
+        "data_range_kelvin": 170.0
+      },
+      "confidence": {
+        "label": "heuristic",
+        "method": "forward_backward_flow_consistency",
+        "mean": 0.7574772238731384,
+        "min": 0.09320059418678284,
+        "max": 1.0,
+        "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAIAAADTED...[truncated_base64]",
+        "display_mapping": {
+          "min": 0.0,
+          "max": 1.0,
+          "colormap": "viridis"
+        }
+      },
+      "residual": {
+        "units": "K",
+        "min_error_k": 0.0,
+        "max_error_k": 10.1446533203125,
+        "mean_error_k": 0.848215639591217,
+        "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAIAAADTED...[truncated_base64]",
+        "display_mapping": {
+          "min_k": 0.0,
+          "max_k": 10.1446533203125,
+          "colormap": "turbo"
+        }
+      },
+      "spearman_confidence_error": -0.49475251070472376,
+      "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAEACAAAAAB5Gf...[truncated_base64]",
+      "display_mapping": {
+        "min_k": 170.0,
+        "max_k": 340.0,
+        "inverted": true,
+        "note": "cold=bright display only"
+      }
+    }
+  ],
+  "_truncated_base64_uris": "Base64 PNG data URIs truncated to stay under 300 KB"
+}

@@ -1,0 +1,4286 @@
+{
+  "_recorded_from": {
+    "command": "GET http://127.0.0.1:8000/scenes",
+    "recorded_at": "2026-12-08T11:24:51.273512+00:00"
+  },
+  "total": 45,
+  "scenes": [
+    {
+      "id": "2024-01-05_00__to__2024-01-05_01",
+      "date": "2024-01-05",
+      "hours": [
+        "2024-01-05_00",
+        "2024-01-05_01"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-01-05_00",
+          "timestamp_start": "2024-01-05T00:00:18.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-01-05_00",
+          "timestamp_start": "2024-01-05T00:10:18.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-01-05_00",
+          "timestamp_start": "2024-01-05T00:20:18.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-01-05_00",
+          "timestamp_start": "2024-01-05T00:30:18.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-01-05_00",
+          "timestamp_start": "2024-01-05T00:40:18.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-01-05_00",
+          "timestamp_start": "2024-01-05T00:50:18.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-01-05_01",
+          "timestamp_start": "2024-01-05T01:00:18.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-01-05_01",
+          "timestamp_start": "2024-01-05T01:10:18.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-01-05_01",
+          "timestamp_start": "2024-01-05T01:20:18.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-01-05_01",
+          "timestamp_start": "2024-01-05T01:30:18.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-01-05_01",
+          "timestamp_start": "2024-01-05T01:40:18.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-01-05_01",
+          "timestamp_start": "2024-01-05T01:50:18.7Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-01-15_03__to__2024-01-15_04",
+      "date": "2024-01-15",
+      "hours": [
+        "2024-01-15_03",
+        "2024-01-15_04"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-01-15_03",
+          "timestamp_start": "2024-01-15T03:00:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-01-15_03",
+          "timestamp_start": "2024-01-15T03:10:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-01-15_03",
+          "timestamp_start": "2024-01-15T03:20:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-01-15_03",
+          "timestamp_start": "2024-01-15T03:30:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-01-15_03",
+          "timestamp_start": "2024-01-15T03:40:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-01-15_03",
+          "timestamp_start": "2024-01-15T03:50:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-01-15_04",
+          "timestamp_start": "2024-01-15T04:00:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-01-15_04",
+          "timestamp_start": "2024-01-15T04:10:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-01-15_04",
+          "timestamp_start": "2024-01-15T04:20:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-01-15_04",
+          "timestamp_start": "2024-01-15T04:30:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-01-15_04",
+          "timestamp_start": "2024-01-15T04:40:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-01-15_04",
+          "timestamp_start": "2024-01-15T04:50:20.5Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-01-25_06__to__2024-01-25_07",
+      "date": "2024-01-25",
+      "hours": [
+        "2024-01-25_06",
+        "2024-01-25_07"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-01-25_06",
+          "timestamp_start": "2024-01-25T06:00:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-01-25_06",
+          "timestamp_start": "2024-01-25T06:10:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-01-25_06",
+          "timestamp_start": "2024-01-25T06:20:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-01-25_06",
+          "timestamp_start": "2024-01-25T06:30:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-01-25_06",
+          "timestamp_start": "2024-01-25T06:40:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-01-25_06",
+          "timestamp_start": "2024-01-25T06:50:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-01-25_07",
+          "timestamp_start": "2024-01-25T07:00:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-01-25_07",
+          "timestamp_start": "2024-01-25T07:10:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-01-25_07",
+          "timestamp_start": "2024-01-25T07:20:20.6Z",
+          "quality_status": "ok_masked"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-01-25_07",
+          "timestamp_start": "2024-01-25T07:30:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-01-25_07",
+          "timestamp_start": "2024-01-25T07:40:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-01-25_07",
+          "timestamp_start": "2024-01-25T07:50:20.6Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-02-05_09__to__2024-02-05_10",
+      "date": "2024-02-05",
+      "hours": [
+        "2024-02-05_09",
+        "2024-02-05_10"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-02-05_09",
+          "timestamp_start": "2024-02-05T09:00:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-02-05_09",
+          "timestamp_start": "2024-02-05T09:10:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-02-05_09",
+          "timestamp_start": "2024-02-05T09:20:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-02-05_09",
+          "timestamp_start": "2024-02-05T09:30:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-02-05_09",
+          "timestamp_start": "2024-02-05T09:40:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-02-05_09",
+          "timestamp_start": "2024-02-05T09:50:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-02-05_10",
+          "timestamp_start": "2024-02-05T10:00:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-02-05_10",
+          "timestamp_start": "2024-02-05T10:10:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-02-05_10",
+          "timestamp_start": "2024-02-05T10:20:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-02-05_10",
+          "timestamp_start": "2024-02-05T10:30:21.1Z",
+          "quality_status": "ok_masked"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-02-05_10",
+          "timestamp_start": "2024-02-05T10:40:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-02-05_10",
+          "timestamp_start": "2024-02-05T10:50:21.1Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-02-15_12",
+      "date": "2024-02-15",
+      "hours": [
+        "2024-02-15_12"
+      ],
+      "scan_count": 6,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-02-15_12",
+          "timestamp_start": "2024-02-15T12:00:20.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-02-15_12",
+          "timestamp_start": "2024-02-15T12:10:20.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-02-15_12",
+          "timestamp_start": "2024-02-15T12:20:20.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-02-15_12",
+          "timestamp_start": "2024-02-15T12:30:20.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-02-15_12",
+          "timestamp_start": "2024-02-15T12:40:20.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-02-15_12",
+          "timestamp_start": "2024-02-15T12:50:20.9Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-02-25_15__to__2024-02-25_16",
+      "date": "2024-02-25",
+      "hours": [
+        "2024-02-25_15",
+        "2024-02-25_16"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-02-25_15",
+          "timestamp_start": "2024-02-25T15:00:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-02-25_15",
+          "timestamp_start": "2024-02-25T15:10:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-02-25_15",
+          "timestamp_start": "2024-02-25T15:20:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-02-25_15",
+          "timestamp_start": "2024-02-25T15:30:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-02-25_15",
+          "timestamp_start": "2024-02-25T15:40:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-02-25_15",
+          "timestamp_start": "2024-02-25T15:50:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-02-25_16",
+          "timestamp_start": "2024-02-25T16:00:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-02-25_16",
+          "timestamp_start": "2024-02-25T16:10:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-02-25_16",
+          "timestamp_start": "2024-02-25T16:20:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-02-25_16",
+          "timestamp_start": "2024-02-25T16:30:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-02-25_16",
+          "timestamp_start": "2024-02-25T16:40:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-02-25_16",
+          "timestamp_start": "2024-02-25T16:50:20.7Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-03-05_18__to__2024-03-05_19",
+      "date": "2024-03-05",
+      "hours": [
+        "2024-03-05_18",
+        "2024-03-05_19"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-03-05_18",
+          "timestamp_start": "2024-03-05T18:00:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-03-05_18",
+          "timestamp_start": "2024-03-05T18:10:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-03-05_18",
+          "timestamp_start": "2024-03-05T18:20:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-03-05_18",
+          "timestamp_start": "2024-03-05T18:30:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-03-05_18",
+          "timestamp_start": "2024-03-05T18:40:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-03-05_18",
+          "timestamp_start": "2024-03-05T18:50:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-03-05_19",
+          "timestamp_start": "2024-03-05T19:00:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-03-05_19",
+          "timestamp_start": "2024-03-05T19:10:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-03-05_19",
+          "timestamp_start": "2024-03-05T19:20:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-03-05_19",
+          "timestamp_start": "2024-03-05T19:30:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-03-05_19",
+          "timestamp_start": "2024-03-05T19:40:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-03-05_19",
+          "timestamp_start": "2024-03-05T19:50:20.3Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-03-15_21__to__2024-03-15_22",
+      "date": "2024-03-15",
+      "hours": [
+        "2024-03-15_21",
+        "2024-03-15_22"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-03-15_21",
+          "timestamp_start": "2024-03-15T21:00:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-03-15_21",
+          "timestamp_start": "2024-03-15T21:10:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-03-15_21",
+          "timestamp_start": "2024-03-15T21:20:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-03-15_21",
+          "timestamp_start": "2024-03-15T21:30:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-03-15_21",
+          "timestamp_start": "2024-03-15T21:40:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-03-15_21",
+          "timestamp_start": "2024-03-15T21:50:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-03-15_22",
+          "timestamp_start": "2024-03-15T22:00:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-03-15_22",
+          "timestamp_start": "2024-03-15T22:10:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-03-15_22",
+          "timestamp_start": "2024-03-15T22:20:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-03-15_22",
+          "timestamp_start": "2024-03-15T22:30:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-03-15_22",
+          "timestamp_start": "2024-03-15T22:40:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-03-15_22",
+          "timestamp_start": "2024-03-15T22:50:20.7Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-03-25_00__to__2024-03-25_01",
+      "date": "2024-03-25",
+      "hours": [
+        "2024-03-25_00",
+        "2024-03-25_01"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-03-25_00",
+          "timestamp_start": "2024-03-25T00:00:18.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-03-25_00",
+          "timestamp_start": "2024-03-25T00:10:18.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-03-25_00",
+          "timestamp_start": "2024-03-25T00:20:18.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-03-25_00",
+          "timestamp_start": "2024-03-25T00:30:18.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-03-25_00",
+          "timestamp_start": "2024-03-25T00:40:18.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-03-25_00",
+          "timestamp_start": "2024-03-25T00:50:18.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-03-25_01",
+          "timestamp_start": "2024-03-25T01:00:18.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-03-25_01",
+          "timestamp_start": "2024-03-25T01:10:18.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-03-25_01",
+          "timestamp_start": "2024-03-25T01:20:18.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-03-25_01",
+          "timestamp_start": "2024-03-25T01:30:18.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-03-25_01",
+          "timestamp_start": "2024-03-25T01:40:18.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-03-25_01",
+          "timestamp_start": "2024-03-25T01:50:18.6Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-04-05_03__to__2024-04-05_04",
+      "date": "2024-04-05",
+      "hours": [
+        "2024-04-05_03",
+        "2024-04-05_04"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-04-05_03",
+          "timestamp_start": "2024-04-05T03:00:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-04-05_03",
+          "timestamp_start": "2024-04-05T03:10:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-04-05_03",
+          "timestamp_start": "2024-04-05T03:20:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-04-05_03",
+          "timestamp_start": "2024-04-05T03:30:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-04-05_03",
+          "timestamp_start": "2024-04-05T03:40:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-04-05_03",
+          "timestamp_start": "2024-04-05T03:50:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-04-05_04",
+          "timestamp_start": "2024-04-05T04:00:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-04-05_04",
+          "timestamp_start": "2024-04-05T04:10:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-04-05_04",
+          "timestamp_start": "2024-04-05T04:20:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-04-05_04",
+          "timestamp_start": "2024-04-05T04:30:20.3Z",
+          "quality_status": "dropout"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-04-05_04",
+          "timestamp_start": "2024-04-05T04:40:21.1Z",
+          "quality_status": "dropout"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-04-05_04",
+          "timestamp_start": "2024-04-05T04:50:22.8Z",
+          "quality_status": "dropout"
+        }
+      ]
+    },
+    {
+      "id": "2024-04-15_06__to__2024-04-15_07",
+      "date": "2024-04-15",
+      "hours": [
+        "2024-04-15_06",
+        "2024-04-15_07"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-04-15_06",
+          "timestamp_start": "2024-04-15T06:00:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-04-15_06",
+          "timestamp_start": "2024-04-15T06:10:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-04-15_06",
+          "timestamp_start": "2024-04-15T06:20:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-04-15_06",
+          "timestamp_start": "2024-04-15T06:30:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-04-15_06",
+          "timestamp_start": "2024-04-15T06:40:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-04-15_06",
+          "timestamp_start": "2024-04-15T06:50:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-04-15_07",
+          "timestamp_start": "2024-04-15T07:00:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-04-15_07",
+          "timestamp_start": "2024-04-15T07:10:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-04-15_07",
+          "timestamp_start": "2024-04-15T07:20:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-04-15_07",
+          "timestamp_start": "2024-04-15T07:30:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-04-15_07",
+          "timestamp_start": "2024-04-15T07:40:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-04-15_07",
+          "timestamp_start": "2024-04-15T07:50:20.8Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-04-25_09__to__2024-04-25_10",
+      "date": "2024-04-25",
+      "hours": [
+        "2024-04-25_09",
+        "2024-04-25_10"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-04-25_09",
+          "timestamp_start": "2024-04-25T09:00:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-04-25_09",
+          "timestamp_start": "2024-04-25T09:10:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-04-25_09",
+          "timestamp_start": "2024-04-25T09:20:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-04-25_09",
+          "timestamp_start": "2024-04-25T09:30:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-04-25_09",
+          "timestamp_start": "2024-04-25T09:40:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-04-25_09",
+          "timestamp_start": "2024-04-25T09:50:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-04-25_10",
+          "timestamp_start": "2024-04-25T10:00:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-04-25_10",
+          "timestamp_start": "2024-04-25T10:10:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-04-25_10",
+          "timestamp_start": "2024-04-25T10:20:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-04-25_10",
+          "timestamp_start": "2024-04-25T10:30:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-04-25_10",
+          "timestamp_start": "2024-04-25T10:40:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-04-25_10",
+          "timestamp_start": "2024-04-25T10:50:20.7Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-05-05_12__to__2024-05-05_13",
+      "date": "2024-05-05",
+      "hours": [
+        "2024-05-05_12",
+        "2024-05-05_13"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-05-05_12",
+          "timestamp_start": "2024-05-05T12:00:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-05-05_12",
+          "timestamp_start": "2024-05-05T12:10:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-05-05_12",
+          "timestamp_start": "2024-05-05T12:20:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-05-05_12",
+          "timestamp_start": "2024-05-05T12:30:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-05-05_12",
+          "timestamp_start": "2024-05-05T12:40:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-05-05_12",
+          "timestamp_start": "2024-05-05T12:50:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-05-05_13",
+          "timestamp_start": "2024-05-05T13:00:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-05-05_13",
+          "timestamp_start": "2024-05-05T13:10:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-05-05_13",
+          "timestamp_start": "2024-05-05T13:20:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-05-05_13",
+          "timestamp_start": "2024-05-05T13:30:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-05-05_13",
+          "timestamp_start": "2024-05-05T13:40:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-05-05_13",
+          "timestamp_start": "2024-05-05T13:50:20.7Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-05-15_15__to__2024-05-15_16",
+      "date": "2024-05-15",
+      "hours": [
+        "2024-05-15_15",
+        "2024-05-15_16"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-05-15_15",
+          "timestamp_start": "2024-05-15T15:00:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-05-15_15",
+          "timestamp_start": "2024-05-15T15:10:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-05-15_15",
+          "timestamp_start": "2024-05-15T15:20:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-05-15_15",
+          "timestamp_start": "2024-05-15T15:30:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-05-15_15",
+          "timestamp_start": "2024-05-15T15:40:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-05-15_15",
+          "timestamp_start": "2024-05-15T15:50:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-05-15_16",
+          "timestamp_start": "2024-05-15T16:00:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-05-15_16",
+          "timestamp_start": "2024-05-15T16:10:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-05-15_16",
+          "timestamp_start": "2024-05-15T16:20:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-05-15_16",
+          "timestamp_start": "2024-05-15T16:30:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-05-15_16",
+          "timestamp_start": "2024-05-15T16:40:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-05-15_16",
+          "timestamp_start": "2024-05-15T16:50:20.5Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-05-25_18__to__2024-05-25_19",
+      "date": "2024-05-25",
+      "hours": [
+        "2024-05-25_18",
+        "2024-05-25_19"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-05-25_18",
+          "timestamp_start": "2024-05-25T18:00:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-05-25_18",
+          "timestamp_start": "2024-05-25T18:10:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-05-25_18",
+          "timestamp_start": "2024-05-25T18:20:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-05-25_18",
+          "timestamp_start": "2024-05-25T18:30:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-05-25_18",
+          "timestamp_start": "2024-05-25T18:40:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-05-25_18",
+          "timestamp_start": "2024-05-25T18:50:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-05-25_19",
+          "timestamp_start": "2024-05-25T19:00:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-05-25_19",
+          "timestamp_start": "2024-05-25T19:10:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-05-25_19",
+          "timestamp_start": "2024-05-25T19:20:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-05-25_19",
+          "timestamp_start": "2024-05-25T19:30:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-05-25_19",
+          "timestamp_start": "2024-05-25T19:40:21.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-05-25_19",
+          "timestamp_start": "2024-05-25T19:50:21.1Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-06-05_21__to__2024-06-05_22",
+      "date": "2024-06-05",
+      "hours": [
+        "2024-06-05_21",
+        "2024-06-05_22"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-06-05_21",
+          "timestamp_start": "2024-06-05T21:00:19.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-06-05_21",
+          "timestamp_start": "2024-06-05T21:10:19.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-06-05_21",
+          "timestamp_start": "2024-06-05T21:20:19.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-06-05_21",
+          "timestamp_start": "2024-06-05T21:30:19.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-06-05_21",
+          "timestamp_start": "2024-06-05T21:40:19.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-06-05_21",
+          "timestamp_start": "2024-06-05T21:50:19.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-06-05_22",
+          "timestamp_start": "2024-06-05T22:00:19.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-06-05_22",
+          "timestamp_start": "2024-06-05T22:10:19.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-06-05_22",
+          "timestamp_start": "2024-06-05T22:20:19.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-06-05_22",
+          "timestamp_start": "2024-06-05T22:30:19.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-06-05_22",
+          "timestamp_start": "2024-06-05T22:40:19.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-06-05_22",
+          "timestamp_start": "2024-06-05T22:50:19.1Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-06-15_00__to__2024-06-15_01",
+      "date": "2024-06-15",
+      "hours": [
+        "2024-06-15_00",
+        "2024-06-15_01"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-06-15_00",
+          "timestamp_start": "2024-06-15T00:00:20.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-06-15_00",
+          "timestamp_start": "2024-06-15T00:10:20.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-06-15_00",
+          "timestamp_start": "2024-06-15T00:20:20.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-06-15_00",
+          "timestamp_start": "2024-06-15T00:30:21.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-06-15_00",
+          "timestamp_start": "2024-06-15T00:40:21.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-06-15_00",
+          "timestamp_start": "2024-06-15T00:50:21.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-06-15_01",
+          "timestamp_start": "2024-06-15T01:00:21.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-06-15_01",
+          "timestamp_start": "2024-06-15T01:10:21.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-06-15_01",
+          "timestamp_start": "2024-06-15T01:20:21.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-06-15_01",
+          "timestamp_start": "2024-06-15T01:30:21.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-06-15_01",
+          "timestamp_start": "2024-06-15T01:40:21.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-06-15_01",
+          "timestamp_start": "2024-06-15T01:50:21.0Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-06-25_03__to__2024-06-25_04",
+      "date": "2024-06-25",
+      "hours": [
+        "2024-06-25_03",
+        "2024-06-25_04"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-06-25_03",
+          "timestamp_start": "2024-06-25T03:00:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-06-25_03",
+          "timestamp_start": "2024-06-25T03:10:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-06-25_03",
+          "timestamp_start": "2024-06-25T03:20:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-06-25_03",
+          "timestamp_start": "2024-06-25T03:30:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-06-25_03",
+          "timestamp_start": "2024-06-25T03:40:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-06-25_03",
+          "timestamp_start": "2024-06-25T03:50:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-06-25_04",
+          "timestamp_start": "2024-06-25T04:00:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-06-25_04",
+          "timestamp_start": "2024-06-25T04:10:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-06-25_04",
+          "timestamp_start": "2024-06-25T04:20:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-06-25_04",
+          "timestamp_start": "2024-06-25T04:30:20.3Z",
+          "quality_status": "ok_masked"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-06-25_04",
+          "timestamp_start": "2024-06-25T04:40:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-06-25_04",
+          "timestamp_start": "2024-06-25T04:50:20.3Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-07-05_06__to__2024-07-05_07",
+      "date": "2024-07-05",
+      "hours": [
+        "2024-07-05_06",
+        "2024-07-05_07"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-07-05_06",
+          "timestamp_start": "2024-07-05T06:00:22.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-07-05_06",
+          "timestamp_start": "2024-07-05T06:10:22.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-07-05_06",
+          "timestamp_start": "2024-07-05T06:20:22.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-07-05_06",
+          "timestamp_start": "2024-07-05T06:30:22.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-07-05_06",
+          "timestamp_start": "2024-07-05T06:40:22.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-07-05_06",
+          "timestamp_start": "2024-07-05T06:50:22.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-07-05_07",
+          "timestamp_start": "2024-07-05T07:00:22.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-07-05_07",
+          "timestamp_start": "2024-07-05T07:10:22.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-07-05_07",
+          "timestamp_start": "2024-07-05T07:20:22.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-07-05_07",
+          "timestamp_start": "2024-07-05T07:30:22.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-07-05_07",
+          "timestamp_start": "2024-07-05T07:40:22.1Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-07-05_07",
+          "timestamp_start": "2024-07-05T07:50:22.1Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-07-15_09__to__2024-07-15_10",
+      "date": "2024-07-15",
+      "hours": [
+        "2024-07-15_09",
+        "2024-07-15_10"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-07-15_09",
+          "timestamp_start": "2024-07-15T09:00:21.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-07-15_09",
+          "timestamp_start": "2024-07-15T09:10:21.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-07-15_09",
+          "timestamp_start": "2024-07-15T09:20:21.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-07-15_09",
+          "timestamp_start": "2024-07-15T09:30:21.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-07-15_09",
+          "timestamp_start": "2024-07-15T09:40:21.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-07-15_09",
+          "timestamp_start": "2024-07-15T09:50:21.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-07-15_10",
+          "timestamp_start": "2024-07-15T10:00:21.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-07-15_10",
+          "timestamp_start": "2024-07-15T10:10:21.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-07-15_10",
+          "timestamp_start": "2024-07-15T10:20:21.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-07-15_10",
+          "timestamp_start": "2024-07-15T10:30:21.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-07-15_10",
+          "timestamp_start": "2024-07-15T10:40:21.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-07-15_10",
+          "timestamp_start": "2024-07-15T10:50:21.2Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-07-25_12__to__2024-07-25_13",
+      "date": "2024-07-25",
+      "hours": [
+        "2024-07-25_12",
+        "2024-07-25_13"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-07-25_12",
+          "timestamp_start": "2024-07-25T12:00:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-07-25_12",
+          "timestamp_start": "2024-07-25T12:10:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-07-25_12",
+          "timestamp_start": "2024-07-25T12:20:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-07-25_12",
+          "timestamp_start": "2024-07-25T12:30:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-07-25_12",
+          "timestamp_start": "2024-07-25T12:40:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-07-25_12",
+          "timestamp_start": "2024-07-25T12:50:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-07-25_13",
+          "timestamp_start": "2024-07-25T13:00:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-07-25_13",
+          "timestamp_start": "2024-07-25T13:10:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-07-25_13",
+          "timestamp_start": "2024-07-25T13:20:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-07-25_13",
+          "timestamp_start": "2024-07-25T13:30:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-07-25_13",
+          "timestamp_start": "2024-07-25T13:40:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-07-25_13",
+          "timestamp_start": "2024-07-25T13:50:20.6Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-08-05_15__to__2024-08-05_16",
+      "date": "2024-08-05",
+      "hours": [
+        "2024-08-05_15",
+        "2024-08-05_16"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-08-05_15",
+          "timestamp_start": "2024-08-05T15:00:20.4Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-08-05_15",
+          "timestamp_start": "2024-08-05T15:10:20.4Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-08-05_15",
+          "timestamp_start": "2024-08-05T15:20:20.4Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-08-05_15",
+          "timestamp_start": "2024-08-05T15:30:20.4Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-08-05_15",
+          "timestamp_start": "2024-08-05T15:40:20.4Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-08-05_15",
+          "timestamp_start": "2024-08-05T15:50:20.4Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-08-05_16",
+          "timestamp_start": "2024-08-05T16:00:20.4Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-08-05_16",
+          "timestamp_start": "2024-08-05T16:10:20.4Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-08-05_16",
+          "timestamp_start": "2024-08-05T16:20:20.4Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-08-05_16",
+          "timestamp_start": "2024-08-05T16:30:20.4Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-08-05_16",
+          "timestamp_start": "2024-08-05T16:40:20.4Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-08-05_16",
+          "timestamp_start": "2024-08-05T16:50:20.4Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-08-15_18__to__2024-08-15_19",
+      "date": "2024-08-15",
+      "hours": [
+        "2024-08-15_18",
+        "2024-08-15_19"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-08-15_18",
+          "timestamp_start": "2024-08-15T18:00:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-08-15_18",
+          "timestamp_start": "2024-08-15T18:10:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-08-15_18",
+          "timestamp_start": "2024-08-15T18:20:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-08-15_18",
+          "timestamp_start": "2024-08-15T18:30:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-08-15_18",
+          "timestamp_start": "2024-08-15T18:40:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-08-15_18",
+          "timestamp_start": "2024-08-15T18:50:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-08-15_19",
+          "timestamp_start": "2024-08-15T19:00:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-08-15_19",
+          "timestamp_start": "2024-08-15T19:10:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-08-15_19",
+          "timestamp_start": "2024-08-15T19:20:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-08-15_19",
+          "timestamp_start": "2024-08-15T19:30:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-08-15_19",
+          "timestamp_start": "2024-08-15T19:40:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-08-15_19",
+          "timestamp_start": "2024-08-15T19:50:20.6Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-08-25_21__to__2024-08-25_22",
+      "date": "2024-08-25",
+      "hours": [
+        "2024-08-25_21",
+        "2024-08-25_22"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-08-25_21",
+          "timestamp_start": "2024-08-25T21:00:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-08-25_21",
+          "timestamp_start": "2024-08-25T21:10:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-08-25_21",
+          "timestamp_start": "2024-08-25T21:20:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-08-25_21",
+          "timestamp_start": "2024-08-25T21:30:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-08-25_21",
+          "timestamp_start": "2024-08-25T21:40:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-08-25_21",
+          "timestamp_start": "2024-08-25T21:50:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-08-25_22",
+          "timestamp_start": "2024-08-25T22:00:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-08-25_22",
+          "timestamp_start": "2024-08-25T22:10:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-08-25_22",
+          "timestamp_start": "2024-08-25T22:20:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-08-25_22",
+          "timestamp_start": "2024-08-25T22:30:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-08-25_22",
+          "timestamp_start": "2024-08-25T22:40:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-08-25_22",
+          "timestamp_start": "2024-08-25T22:50:20.3Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-09-05_00__to__2024-09-05_01",
+      "date": "2024-09-05",
+      "hours": [
+        "2024-09-05_00",
+        "2024-09-05_01"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-09-05_00",
+          "timestamp_start": "2024-09-05T00:00:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-09-05_00",
+          "timestamp_start": "2024-09-05T00:10:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-09-05_00",
+          "timestamp_start": "2024-09-05T00:20:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-09-05_00",
+          "timestamp_start": "2024-09-05T00:30:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-09-05_00",
+          "timestamp_start": "2024-09-05T00:40:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-09-05_00",
+          "timestamp_start": "2024-09-05T00:50:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-09-05_01",
+          "timestamp_start": "2024-09-05T01:00:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-09-05_01",
+          "timestamp_start": "2024-09-05T01:10:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-09-05_01",
+          "timestamp_start": "2024-09-05T01:20:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-09-05_01",
+          "timestamp_start": "2024-09-05T01:30:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-09-05_01",
+          "timestamp_start": "2024-09-05T01:40:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-09-05_01",
+          "timestamp_start": "2024-09-05T01:50:20.3Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-09-15_03__to__2024-09-15_04",
+      "date": "2024-09-15",
+      "hours": [
+        "2024-09-15_03",
+        "2024-09-15_04"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-09-15_03",
+          "timestamp_start": "2024-09-15T03:00:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-09-15_03",
+          "timestamp_start": "2024-09-15T03:10:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-09-15_03",
+          "timestamp_start": "2024-09-15T03:20:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-09-15_03",
+          "timestamp_start": "2024-09-15T03:30:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-09-15_03",
+          "timestamp_start": "2024-09-15T03:40:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-09-15_03",
+          "timestamp_start": "2024-09-15T03:50:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-09-15_04",
+          "timestamp_start": "2024-09-15T04:00:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-09-15_04",
+          "timestamp_start": "2024-09-15T04:10:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-09-15_04",
+          "timestamp_start": "2024-09-15T04:20:20.6Z",
+          "quality_status": "dropout"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-09-15_04",
+          "timestamp_start": "2024-09-15T04:30:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-09-15_04",
+          "timestamp_start": "2024-09-15T04:40:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-09-15_04",
+          "timestamp_start": "2024-09-15T04:50:20.6Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-09-25_06__to__2024-09-25_07",
+      "date": "2024-09-25",
+      "hours": [
+        "2024-09-25_06",
+        "2024-09-25_07"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-09-25_06",
+          "timestamp_start": "2024-09-25T06:00:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-09-25_06",
+          "timestamp_start": "2024-09-25T06:10:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-09-25_06",
+          "timestamp_start": "2024-09-25T06:20:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-09-25_06",
+          "timestamp_start": "2024-09-25T06:30:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-09-25_06",
+          "timestamp_start": "2024-09-25T06:40:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-09-25_06",
+          "timestamp_start": "2024-09-25T06:50:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-09-25_07",
+          "timestamp_start": "2024-09-25T07:00:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-09-25_07",
+          "timestamp_start": "2024-09-25T07:10:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-09-25_07",
+          "timestamp_start": "2024-09-25T07:20:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-09-25_07",
+          "timestamp_start": "2024-09-25T07:30:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-09-25_07",
+          "timestamp_start": "2024-09-25T07:40:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-09-25_07",
+          "timestamp_start": "2024-09-25T07:50:20.8Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-10-05_09__to__2024-10-05_10",
+      "date": "2024-10-05",
+      "hours": [
+        "2024-10-05_09",
+        "2024-10-05_10"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-10-05_09",
+          "timestamp_start": "2024-10-05T09:00:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-10-05_09",
+          "timestamp_start": "2024-10-05T09:10:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-10-05_09",
+          "timestamp_start": "2024-10-05T09:20:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-10-05_09",
+          "timestamp_start": "2024-10-05T09:30:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-10-05_09",
+          "timestamp_start": "2024-10-05T09:40:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-10-05_09",
+          "timestamp_start": "2024-10-05T09:50:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-10-05_10",
+          "timestamp_start": "2024-10-05T10:00:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-10-05_10",
+          "timestamp_start": "2024-10-05T10:10:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-10-05_10",
+          "timestamp_start": "2024-10-05T10:20:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-10-05_10",
+          "timestamp_start": "2024-10-05T10:30:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-10-05_10",
+          "timestamp_start": "2024-10-05T10:40:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-10-05_10",
+          "timestamp_start": "2024-10-05T10:50:20.7Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-10-15_12__to__2024-10-15_13",
+      "date": "2024-10-15",
+      "hours": [
+        "2024-10-15_12",
+        "2024-10-15_13"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-10-15_12",
+          "timestamp_start": "2024-10-15T12:00:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-10-15_12",
+          "timestamp_start": "2024-10-15T12:10:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-10-15_12",
+          "timestamp_start": "2024-10-15T12:20:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-10-15_12",
+          "timestamp_start": "2024-10-15T12:30:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-10-15_12",
+          "timestamp_start": "2024-10-15T12:40:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-10-15_12",
+          "timestamp_start": "2024-10-15T12:50:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-10-15_13",
+          "timestamp_start": "2024-10-15T13:00:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-10-15_13",
+          "timestamp_start": "2024-10-15T13:10:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-10-15_13",
+          "timestamp_start": "2024-10-15T13:20:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-10-15_13",
+          "timestamp_start": "2024-10-15T13:30:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-10-15_13",
+          "timestamp_start": "2024-10-15T13:40:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-10-15_13",
+          "timestamp_start": "2024-10-15T13:50:20.5Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-10-25_15__to__2024-10-25_16",
+      "date": "2024-10-25",
+      "hours": [
+        "2024-10-25_15",
+        "2024-10-25_16"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-10-25_15",
+          "timestamp_start": "2024-10-25T15:00:19.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-10-25_15",
+          "timestamp_start": "2024-10-25T15:10:19.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-10-25_15",
+          "timestamp_start": "2024-10-25T15:20:19.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-10-25_15",
+          "timestamp_start": "2024-10-25T15:30:19.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-10-25_15",
+          "timestamp_start": "2024-10-25T15:40:19.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-10-25_15",
+          "timestamp_start": "2024-10-25T15:50:19.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-10-25_16",
+          "timestamp_start": "2024-10-25T16:00:19.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-10-25_16",
+          "timestamp_start": "2024-10-25T16:10:19.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-10-25_16",
+          "timestamp_start": "2024-10-25T16:20:19.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-10-25_16",
+          "timestamp_start": "2024-10-25T16:30:19.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-10-25_16",
+          "timestamp_start": "2024-10-25T16:40:19.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-10-25_16",
+          "timestamp_start": "2024-10-25T16:50:19.7Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-11-05_18__to__2024-11-05_19",
+      "date": "2024-11-05",
+      "hours": [
+        "2024-11-05_18",
+        "2024-11-05_19"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-11-05_18",
+          "timestamp_start": "2024-11-05T18:00:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-11-05_18",
+          "timestamp_start": "2024-11-05T18:10:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-11-05_18",
+          "timestamp_start": "2024-11-05T18:20:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-11-05_18",
+          "timestamp_start": "2024-11-05T18:30:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-11-05_18",
+          "timestamp_start": "2024-11-05T18:40:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-11-05_18",
+          "timestamp_start": "2024-11-05T18:50:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-11-05_19",
+          "timestamp_start": "2024-11-05T19:00:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-11-05_19",
+          "timestamp_start": "2024-11-05T19:10:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-11-05_19",
+          "timestamp_start": "2024-11-05T19:20:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-11-05_19",
+          "timestamp_start": "2024-11-05T19:30:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-11-05_19",
+          "timestamp_start": "2024-11-05T19:40:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-11-05_19",
+          "timestamp_start": "2024-11-05T19:50:20.6Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-11-15_21__to__2024-11-15_22",
+      "date": "2024-11-15",
+      "hours": [
+        "2024-11-15_21",
+        "2024-11-15_22"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-11-15_21",
+          "timestamp_start": "2024-11-15T21:00:19.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-11-15_21",
+          "timestamp_start": "2024-11-15T21:10:19.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-11-15_21",
+          "timestamp_start": "2024-11-15T21:20:19.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-11-15_21",
+          "timestamp_start": "2024-11-15T21:30:19.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-11-15_21",
+          "timestamp_start": "2024-11-15T21:40:19.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-11-15_21",
+          "timestamp_start": "2024-11-15T21:50:19.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-11-15_22",
+          "timestamp_start": "2024-11-15T22:00:19.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-11-15_22",
+          "timestamp_start": "2024-11-15T22:10:19.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-11-15_22",
+          "timestamp_start": "2024-11-15T22:20:19.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-11-15_22",
+          "timestamp_start": "2024-11-15T22:30:19.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-11-15_22",
+          "timestamp_start": "2024-11-15T22:40:19.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-11-15_22",
+          "timestamp_start": "2024-11-15T22:50:19.8Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-11-25_00__to__2024-11-25_01",
+      "date": "2024-11-25",
+      "hours": [
+        "2024-11-25_00",
+        "2024-11-25_01"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-11-25_00",
+          "timestamp_start": "2024-11-25T00:00:20.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-11-25_00",
+          "timestamp_start": "2024-11-25T00:10:20.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-11-25_00",
+          "timestamp_start": "2024-11-25T00:20:20.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-11-25_00",
+          "timestamp_start": "2024-11-25T00:30:20.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-11-25_00",
+          "timestamp_start": "2024-11-25T00:40:20.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-11-25_00",
+          "timestamp_start": "2024-11-25T00:50:20.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-11-25_01",
+          "timestamp_start": "2024-11-25T01:00:20.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-11-25_01",
+          "timestamp_start": "2024-11-25T01:10:20.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-11-25_01",
+          "timestamp_start": "2024-11-25T01:20:20.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-11-25_01",
+          "timestamp_start": "2024-11-25T01:30:20.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-11-25_01",
+          "timestamp_start": "2024-11-25T01:40:20.2Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-11-25_01",
+          "timestamp_start": "2024-11-25T01:50:20.2Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-12-05_03__to__2024-12-05_04",
+      "date": "2024-12-05",
+      "hours": [
+        "2024-12-05_03",
+        "2024-12-05_04"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-12-05_03",
+          "timestamp_start": "2024-12-05T03:00:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-12-05_03",
+          "timestamp_start": "2024-12-05T03:10:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-12-05_03",
+          "timestamp_start": "2024-12-05T03:20:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-12-05_03",
+          "timestamp_start": "2024-12-05T03:30:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-12-05_03",
+          "timestamp_start": "2024-12-05T03:40:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-12-05_03",
+          "timestamp_start": "2024-12-05T03:50:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-12-05_04",
+          "timestamp_start": "2024-12-05T04:00:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-12-05_04",
+          "timestamp_start": "2024-12-05T04:10:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-12-05_04",
+          "timestamp_start": "2024-12-05T04:20:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-12-05_04",
+          "timestamp_start": "2024-12-05T04:30:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-12-05_04",
+          "timestamp_start": "2024-12-05T04:40:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-12-05_04",
+          "timestamp_start": "2024-12-05T04:50:20.9Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-12-15_06__to__2024-12-15_07",
+      "date": "2024-12-15",
+      "hours": [
+        "2024-12-15_06",
+        "2024-12-15_07"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-12-15_06",
+          "timestamp_start": "2024-12-15T06:00:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-12-15_06",
+          "timestamp_start": "2024-12-15T06:10:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-12-15_06",
+          "timestamp_start": "2024-12-15T06:20:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-12-15_06",
+          "timestamp_start": "2024-12-15T06:30:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-12-15_06",
+          "timestamp_start": "2024-12-15T06:40:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-12-15_06",
+          "timestamp_start": "2024-12-15T06:50:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-12-15_07",
+          "timestamp_start": "2024-12-15T07:00:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-12-15_07",
+          "timestamp_start": "2024-12-15T07:10:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-12-15_07",
+          "timestamp_start": "2024-12-15T07:20:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-12-15_07",
+          "timestamp_start": "2024-12-15T07:30:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-12-15_07",
+          "timestamp_start": "2024-12-15T07:40:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-12-15_07",
+          "timestamp_start": "2024-12-15T07:50:20.7Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2024-12-25_09__to__2024-12-25_10",
+      "date": "2024-12-25",
+      "hours": [
+        "2024-12-25_09",
+        "2024-12-25_10"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2024-12-25_09",
+          "timestamp_start": "2024-12-25T09:00:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2024-12-25_09",
+          "timestamp_start": "2024-12-25T09:10:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2024-12-25_09",
+          "timestamp_start": "2024-12-25T09:20:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2024-12-25_09",
+          "timestamp_start": "2024-12-25T09:30:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2024-12-25_09",
+          "timestamp_start": "2024-12-25T09:40:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2024-12-25_09",
+          "timestamp_start": "2024-12-25T09:50:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2024-12-25_10",
+          "timestamp_start": "2024-12-25T10:00:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2024-12-25_10",
+          "timestamp_start": "2024-12-25T10:10:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2024-12-25_10",
+          "timestamp_start": "2024-12-25T10:20:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2024-12-25_10",
+          "timestamp_start": "2024-12-25T10:30:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2024-12-25_10",
+          "timestamp_start": "2024-12-25T10:40:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2024-12-25_10",
+          "timestamp_start": "2024-12-25T10:50:20.5Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2025-01-05_12__to__2025-01-05_13",
+      "date": "2025-01-05",
+      "hours": [
+        "2025-01-05_12",
+        "2025-01-05_13"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2025-01-05_12",
+          "timestamp_start": "2025-01-05T12:00:21.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2025-01-05_12",
+          "timestamp_start": "2025-01-05T12:10:21.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2025-01-05_12",
+          "timestamp_start": "2025-01-05T12:20:21.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2025-01-05_12",
+          "timestamp_start": "2025-01-05T12:30:21.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2025-01-05_12",
+          "timestamp_start": "2025-01-05T12:40:21.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2025-01-05_12",
+          "timestamp_start": "2025-01-05T12:50:21.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2025-01-05_13",
+          "timestamp_start": "2025-01-05T13:00:21.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2025-01-05_13",
+          "timestamp_start": "2025-01-05T13:10:21.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2025-01-05_13",
+          "timestamp_start": "2025-01-05T13:20:21.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2025-01-05_13",
+          "timestamp_start": "2025-01-05T13:30:21.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2025-01-05_13",
+          "timestamp_start": "2025-01-05T13:40:21.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2025-01-05_13",
+          "timestamp_start": "2025-01-05T13:50:21.0Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2025-01-15_15__to__2025-01-15_16",
+      "date": "2025-01-15",
+      "hours": [
+        "2025-01-15_15",
+        "2025-01-15_16"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2025-01-15_15",
+          "timestamp_start": "2025-01-15T15:00:20.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2025-01-15_15",
+          "timestamp_start": "2025-01-15T15:10:20.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2025-01-15_15",
+          "timestamp_start": "2025-01-15T15:20:20.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2025-01-15_15",
+          "timestamp_start": "2025-01-15T15:30:20.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2025-01-15_15",
+          "timestamp_start": "2025-01-15T15:40:20.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2025-01-15_15",
+          "timestamp_start": "2025-01-15T15:50:20.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2025-01-15_16",
+          "timestamp_start": "2025-01-15T16:00:20.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2025-01-15_16",
+          "timestamp_start": "2025-01-15T16:10:20.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2025-01-15_16",
+          "timestamp_start": "2025-01-15T16:20:20.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2025-01-15_16",
+          "timestamp_start": "2025-01-15T16:30:20.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2025-01-15_16",
+          "timestamp_start": "2025-01-15T16:40:20.9Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2025-01-15_16",
+          "timestamp_start": "2025-01-15T16:50:20.9Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2025-01-25_18__to__2025-01-25_19",
+      "date": "2025-01-25",
+      "hours": [
+        "2025-01-25_18",
+        "2025-01-25_19"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2025-01-25_18",
+          "timestamp_start": "2025-01-25T18:00:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2025-01-25_18",
+          "timestamp_start": "2025-01-25T18:10:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2025-01-25_18",
+          "timestamp_start": "2025-01-25T18:20:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2025-01-25_18",
+          "timestamp_start": "2025-01-25T18:30:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2025-01-25_18",
+          "timestamp_start": "2025-01-25T18:40:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2025-01-25_18",
+          "timestamp_start": "2025-01-25T18:50:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2025-01-25_19",
+          "timestamp_start": "2025-01-25T19:00:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2025-01-25_19",
+          "timestamp_start": "2025-01-25T19:10:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2025-01-25_19",
+          "timestamp_start": "2025-01-25T19:20:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2025-01-25_19",
+          "timestamp_start": "2025-01-25T19:30:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2025-01-25_19",
+          "timestamp_start": "2025-01-25T19:40:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2025-01-25_19",
+          "timestamp_start": "2025-01-25T19:50:20.5Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2025-02-05_21__to__2025-02-05_22",
+      "date": "2025-02-05",
+      "hours": [
+        "2025-02-05_21",
+        "2025-02-05_22"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2025-02-05_21",
+          "timestamp_start": "2025-02-05T21:00:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2025-02-05_21",
+          "timestamp_start": "2025-02-05T21:10:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2025-02-05_21",
+          "timestamp_start": "2025-02-05T21:20:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2025-02-05_21",
+          "timestamp_start": "2025-02-05T21:30:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2025-02-05_21",
+          "timestamp_start": "2025-02-05T21:40:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2025-02-05_21",
+          "timestamp_start": "2025-02-05T21:50:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2025-02-05_22",
+          "timestamp_start": "2025-02-05T22:00:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2025-02-05_22",
+          "timestamp_start": "2025-02-05T22:10:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2025-02-05_22",
+          "timestamp_start": "2025-02-05T22:20:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2025-02-05_22",
+          "timestamp_start": "2025-02-05T22:30:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2025-02-05_22",
+          "timestamp_start": "2025-02-05T22:40:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2025-02-05_22",
+          "timestamp_start": "2025-02-05T22:50:20.3Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2025-02-15_00__to__2025-02-15_01",
+      "date": "2025-02-15",
+      "hours": [
+        "2025-02-15_00",
+        "2025-02-15_01"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2025-02-15_00",
+          "timestamp_start": "2025-02-15T00:00:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2025-02-15_00",
+          "timestamp_start": "2025-02-15T00:10:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2025-02-15_00",
+          "timestamp_start": "2025-02-15T00:20:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2025-02-15_00",
+          "timestamp_start": "2025-02-15T00:30:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2025-02-15_00",
+          "timestamp_start": "2025-02-15T00:40:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2025-02-15_00",
+          "timestamp_start": "2025-02-15T00:50:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2025-02-15_01",
+          "timestamp_start": "2025-02-15T01:00:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2025-02-15_01",
+          "timestamp_start": "2025-02-15T01:10:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2025-02-15_01",
+          "timestamp_start": "2025-02-15T01:20:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2025-02-15_01",
+          "timestamp_start": "2025-02-15T01:30:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2025-02-15_01",
+          "timestamp_start": "2025-02-15T01:40:20.8Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2025-02-15_01",
+          "timestamp_start": "2025-02-15T01:50:20.8Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2025-03-05_03__to__2025-03-05_04",
+      "date": "2025-03-05",
+      "hours": [
+        "2025-03-05_03",
+        "2025-03-05_04"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2025-03-05_03",
+          "timestamp_start": "2025-03-05T03:00:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2025-03-05_03",
+          "timestamp_start": "2025-03-05T03:10:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2025-03-05_03",
+          "timestamp_start": "2025-03-05T03:20:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2025-03-05_03",
+          "timestamp_start": "2025-03-05T03:30:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2025-03-05_03",
+          "timestamp_start": "2025-03-05T03:40:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2025-03-05_03",
+          "timestamp_start": "2025-03-05T03:50:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2025-03-05_04",
+          "timestamp_start": "2025-03-05T04:00:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2025-03-05_04",
+          "timestamp_start": "2025-03-05T04:10:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2025-03-05_04",
+          "timestamp_start": "2025-03-05T04:20:20.3Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2025-03-05_04",
+          "timestamp_start": "2025-03-05T04:30:20.3Z",
+          "quality_status": "dropout"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2025-03-05_04",
+          "timestamp_start": "2025-03-05T04:40:20.3Z",
+          "quality_status": "dropout"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2025-03-05_04",
+          "timestamp_start": "2025-03-05T04:50:20.3Z",
+          "quality_status": "dropout"
+        }
+      ]
+    },
+    {
+      "id": "2025-03-15_06__to__2025-03-15_07",
+      "date": "2025-03-15",
+      "hours": [
+        "2025-03-15_06",
+        "2025-03-15_07"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2025-03-15_06",
+          "timestamp_start": "2025-03-15T06:00:19.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2025-03-15_06",
+          "timestamp_start": "2025-03-15T06:10:19.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2025-03-15_06",
+          "timestamp_start": "2025-03-15T06:20:19.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2025-03-15_06",
+          "timestamp_start": "2025-03-15T06:30:19.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2025-03-15_06",
+          "timestamp_start": "2025-03-15T06:40:19.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2025-03-15_06",
+          "timestamp_start": "2025-03-15T06:50:19.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2025-03-15_07",
+          "timestamp_start": "2025-03-15T07:00:19.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2025-03-15_07",
+          "timestamp_start": "2025-03-15T07:10:19.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2025-03-15_07",
+          "timestamp_start": "2025-03-15T07:20:19.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2025-03-15_07",
+          "timestamp_start": "2025-03-15T07:30:19.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2025-03-15_07",
+          "timestamp_start": "2025-03-15T07:40:19.0Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2025-03-15_07",
+          "timestamp_start": "2025-03-15T07:50:19.0Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2025-03-25_09__to__2025-03-25_10",
+      "date": "2025-03-25",
+      "hours": [
+        "2025-03-25_09",
+        "2025-03-25_10"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2025-03-25_09",
+          "timestamp_start": "2025-03-25T09:00:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2025-03-25_09",
+          "timestamp_start": "2025-03-25T09:10:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2025-03-25_09",
+          "timestamp_start": "2025-03-25T09:20:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2025-03-25_09",
+          "timestamp_start": "2025-03-25T09:30:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2025-03-25_09",
+          "timestamp_start": "2025-03-25T09:40:20.7Z",
+          "quality_status": "ok_masked"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2025-03-25_09",
+          "timestamp_start": "2025-03-25T09:50:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2025-03-25_10",
+          "timestamp_start": "2025-03-25T10:00:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2025-03-25_10",
+          "timestamp_start": "2025-03-25T10:10:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2025-03-25_10",
+          "timestamp_start": "2025-03-25T10:20:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2025-03-25_10",
+          "timestamp_start": "2025-03-25T10:30:20.7Z",
+          "quality_status": "ok_masked"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2025-03-25_10",
+          "timestamp_start": "2025-03-25T10:40:20.7Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2025-03-25_10",
+          "timestamp_start": "2025-03-25T10:50:20.7Z",
+          "quality_status": "ok"
+        }
+      ]
+    },
+    {
+      "id": "2025-04-02_12__to__2025-04-02_13",
+      "date": "2025-04-02",
+      "hours": [
+        "2025-04-02_12",
+        "2025-04-02_13"
+      ],
+      "scan_count": 12,
+      "gaps_minutes": [
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100,
+        110
+      ],
+      "scans": [
+        {
+          "scan_index": 0,
+          "hour_id": "2025-04-02_12",
+          "timestamp_start": "2025-04-02T12:00:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 1,
+          "hour_id": "2025-04-02_12",
+          "timestamp_start": "2025-04-02T12:10:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 2,
+          "hour_id": "2025-04-02_12",
+          "timestamp_start": "2025-04-02T12:20:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 3,
+          "hour_id": "2025-04-02_12",
+          "timestamp_start": "2025-04-02T12:30:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 4,
+          "hour_id": "2025-04-02_12",
+          "timestamp_start": "2025-04-02T12:40:20.5Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 5,
+          "hour_id": "2025-04-02_12",
+          "timestamp_start": "2025-04-02T12:50:20.5Z",
+          "quality_status": "ok_masked"
+        },
+        {
+          "scan_index": 6,
+          "hour_id": "2025-04-02_13",
+          "timestamp_start": "2025-04-02T13:00:20.6Z",
+          "quality_status": "ok_masked"
+        },
+        {
+          "scan_index": 7,
+          "hour_id": "2025-04-02_13",
+          "timestamp_start": "2025-04-02T13:10:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 8,
+          "hour_id": "2025-04-02_13",
+          "timestamp_start": "2025-04-02T13:20:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 9,
+          "hour_id": "2025-04-02_13",
+          "timestamp_start": "2025-04-02T13:30:20.6Z",
+          "quality_status": "ok"
+        },
+        {
+          "scan_index": 10,
+          "hour_id": "2025-04-02_13",
+          "timestamp_start": "2025-04-02T13:40:20.6Z",
+          "quality_status": "ok_masked"
+        },
+        {
+          "scan_index": 11,
+          "hour_id": "2025-04-02_13",
+          "timestamp_start": "2025-04-02T13:50:20.6Z",
+          "quality_status": "ok"
+        }
+      ]
+    }
+  ]
+}
