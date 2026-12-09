@@ -3,6 +3,7 @@ import { Link } from "react-router";
 import { useResults } from "../api/hooks";
 import type { ResultsResponse, ResultSample } from "../api/types";
 import { ErrorState, Notice, Skeleton } from "../components/ui";
+import { RevealText, Scramble } from "../components/motion";
 import { aggregate, fmt, intervalLabel, methodLabel, MOTION_BINS } from "../lib/format";
 import "../styles/results.css";
 
@@ -337,8 +338,9 @@ export default function Results() {
     <div className="page results-page">
       <div className="wrap">
         <header className="res-head">
-          <h1 className="display h1">Results</h1>
-          <p className="lede">
+          <Scramble as="span" className="hud" text="[ RESULTS ] TEST SPLIT, KELVIN" />
+          <RevealText as="h1" className="display h1" text="Results" />
+          <p className="lede" data-reveal>
             How close each method gets to scans it never saw, measured in Kelvin at native resolution on 512 by 512 crops
             from days kept out of training.
           </p>

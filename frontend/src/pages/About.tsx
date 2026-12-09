@@ -2,6 +2,7 @@ import { useEffect, useRef } from "react";
 import { Link } from "react-router";
 import { useHealth, usePreview, useReducedMotion, useScenes } from "../api/hooks";
 import { FrameBadge } from "../components/ui";
+import { RevealText, Scramble } from "../components/motion";
 import { utcDate, utcTime } from "../lib/format";
 import "../styles/about.css";
 
@@ -91,8 +92,9 @@ export default function About() {
     <div className="page about-page">
       <div className="wrap">
         <header className="about-head">
-          <h1 className="display h1">Data, method and credits</h1>
-          <p className="lede">
+          <Scramble as="span" className="hud" text="[ ABOUT ] DATA AND CREDITS" />
+          <RevealText as="h1" className="display h1" text="Data, method and credits" />
+          <p className="lede" data-reveal>
             ASTRA is a university project in Engineering Design and Innovation. It asks one question: how well can the
             minutes between two geostationary infrared scans be rebuilt, and how do we know?
           </p>

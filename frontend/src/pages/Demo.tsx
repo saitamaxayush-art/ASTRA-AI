@@ -5,17 +5,18 @@ import { Pause, Play } from "lucide-react";
 import { api } from "../api/client";
 import { SAMPLE } from "../sample/sample";
 import { useDataMode, useDemoScenes, useMethods, useReducedMotion } from "../api/hooks";
-import type { DemoScene } from "../api/types";
+import type { DemoScene, ReconResult } from "../api/types";
 import { Ribbons } from "../components/Ribbons";
+import { Bracket, CountUp, RevealText, Scramble } from "../components/motion";
 import { DisplayNote, ErrorState, FrameBadge, FrameImg, Skeleton } from "../components/ui";
-import { fmt, fmtT, gtMatch, methodLabel, utcTime, utcDate, FULL_DISK } from "../lib/format";
+import { fmt, fmtT, gtMatch, methodLabel, minutesBetween, utcDate, utcTime, FULL_DISK } from "../lib/format";
 import "../styles/demo.css";
 
-function SceneCard({ s, active, onPick, live }: { s: DemoScene; active: boolean; onPick: () => void; live: boolean }) {
+function SceneCard({ s, active, onPick, live, index }: { s: DemoScene; active: boolean; onPick: () => void; live: boolean; index: number }) {
   const [y0, x0, y1, x1] = s.bbox;
   const pct = (v: number) => `${(v / FULL_DISK) * 100}%`;
   return (
-    <button className={`demo-card ${active ? "on" : ""}`} onClick={onPick} aria-pressed={active}>
+    <button className={`demo-card ${active ? "on" : ""}`} onClick={onPick} aria-pressed={active} data-reveal style={{ transitionDelay: `${index * 90}ms` }}>
       <span className="dc-disk">
         {live && <img src={api.previewUrl(s.scene_id, s.t0_scan, 256)} alt="" loading="lazy" onError={(e) => (e.currentTarget.style.visibility = "hidden")} />}
         <span className="dc-box" style={{ top: pct(y0), left: pct(x0), height: pct(y1 - y0), width: pct(x1 - x0) }} />
@@ -24,11 +25,7 @@ function SceneCard({ s, active, onPick, live }: { s: DemoScene; active: boolean;
         <span className="dc-cat">{s.scene_category}</span>
         <span className="small">{utcDate(`${s.scene_id.slice(0, 10)}T00:00:00Z`)}</span>
         <span className="small muted">
-          {Number.isFinite(s.mean_motion_px) ? (
-            <>
-              Mean motion <span className="num">{fmt(s.mean_motion_px, 1)} px</span>,{" "}
-            </>
-          ) : null}
+          {Number.isFinite(s.mean_motion_px) ? <>Mean motion <span className="num">{fmt(s.mean_motion_px, 1)} px</span>, </> : null}
           {x1 - x0} × {y1 - y0} px crop
         </span>
       </span>
@@ -45,6 +42,8 @@ export default function Demo() {
   const [method, setMethod] = useState<string>("");
   const [frame, setFrame] = useState(0);
   const [playing, setPlaying] = useState(!reduced);
+  const [speed, setSpeed] = useState(1);
+  const [swipe, setSwipe] = useState(50);
 
   // Sample mode: the recording covers one request, so the demo is that one
   // recorded crop (never a different scene with the same pictures).
@@ -67,14 +66,9 @@ export default function Demo() {
   const scene = demoScenes[pick] ?? null;
   const ready = useMemo(() => new Set((methodsQ.data?.methods ?? []).filter((m) => m.status === "ready").map((m) => m.id)), [methodsQ.data]);
   const methods = useMemo(
-    () =>
-      (demo.data?.methods ?? [])
-        .filter((m) => ready.size === 0 || ready.has(m))
-        .filter((m) => !isSample || SAMPLE.methods.includes(m)),
+    () => (demo.data?.methods ?? []).filter((m) => ready.size === 0 || ready.has(m)).filter((m) => !isSample || SAMPLE.methods.includes(m)),
     [demo.data, ready, isSample],
   );
-
-
 
   const region = useQuery({
     queryKey: ["demo-region", scene?.scene_id, scene?.bbox?.join(",")],
@@ -101,8 +95,8 @@ export default function Demo() {
 
   useEffect(() => {
     if (!methods.length) return;
-    if (methods.includes(method) && (!recon.data || recon.data.results.some((r) => r.method === method && r.image))) return;
     const withImage = (m: string) => !recon.data || recon.data.results.some((r) => r.method === m && !!r.image);
+    if (methods.includes(method) && withImage(method)) return;
     setMethod((methods.includes("rife_astra") && withImage("rife_astra") && "rife_astra") || methods.find(withImage) || methods[0]);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [methods, recon.data]);
@@ -111,25 +105,38 @@ export default function Demo() {
     if (!region.data || !recon.data) return [];
     const recs = recon.data.results.filter((r) => r.method === method).sort((a, b) => a.t - b.t);
     return [
-      { kind: "observed" as const, label: `T0, ${utcTime(region.data.t0.timestamp_start)}`, image: region.data.t0.image, t: 0, r: null },
-      ...recs.map((r) => ({ kind: "reconstructed" as const, label: `t = ${fmtT(r.t)}`, image: r.image, t: r.t, r })),
-      { kind: "observed" as const, label: `T1, ${utcTime(region.data.t1.timestamp_start)}`, image: region.data.t1.image, t: 1, r: null },
+      { kind: "observed" as const, label: "T0", time: region.data.t0.timestamp_start, image: region.data.t0.image, t: 0, r: null as ReconResult | null },
+      ...recs.map((r) => ({ kind: "reconstructed" as const, label: `t = ${fmtT(r.t)}`, time: "", image: r.image, t: r.t, r })),
+      { kind: "observed" as const, label: "T1", time: region.data.t1.timestamp_start, image: region.data.t1.image, t: 1, r: null as ReconResult | null },
     ];
   }, [region.data, recon.data, method]);
 
   useEffect(() => setFrame(0), [pick, method]);
   useEffect(() => {
     if (!playing || seq.length < 2) return;
-    const id = setInterval(() => setFrame((f) => (f + 1) % seq.length), 900);
+    const id = setInterval(() => setFrame((f) => (f + 1) % seq.length), 1100 / speed);
     return () => clearInterval(id);
-  }, [playing, seq.length]);
+  }, [playing, seq.length, speed]);
 
   const cur = seq[frame];
-  const gt = cur?.r && region.data ? (() => {
+  const gt = useMemo(() => {
+    if (!cur?.r || !region.data) return null;
     const m = gtMatch(cur.r);
     return m ? region.data.ground_truths.find((g) => g.scene_scan_index === m.scene_scan_index) ?? null : null;
-  })() : null;
+  }, [cur, region.data]);
 
+  // RMSE of every method at the current t (only where a real scan exists).
+  const rankAtT = useMemo(() => {
+    if (!cur?.r || !recon.data) return [] as { m: string; rmse: number | null }[];
+    return methods.map((m) => ({
+      m,
+      rmse: recon.data!.results.find((r) => r.method === m && Math.abs(r.t - cur.t) < 1e-4)?.metrics?.rmse ?? null,
+    }));
+  }, [cur, recon.data, methods]);
+  const bestRmse = Math.min(...rankAtT.map((r) => r.rmse ?? Infinity));
+
+  const minutes = region.data ? minutesBetween(region.data.t0.timestamp_start, region.data.t1.timestamp_start) : null;
+  const clock = cur && region.data ? (cur.time || new Date(new Date(region.data.t0.timestamp_start).getTime() + cur.t * (minutes ?? 0) * 60000).toISOString()) : null;
   const studioLink = scene
     ? `/studio?scene=${encodeURIComponent(scene.scene_id)}&t0=${scene.t0_scan}&t1=${scene.t1_scan}&bbox=${scene.bbox.join(",")}&methods=${methods.join(",")}&run=1`
     : "/studio";
@@ -139,14 +146,15 @@ export default function Demo() {
       <Ribbons reduced={reduced} />
       <div className="wrap demo-wrap">
         <header className="demo-head">
-          <h1 className="display h1">Demo scenes</h1>
-          <p className="lede">
-            Hand-picked crops, from calm skies to fast-moving weather, with results cached on the backend so they open
-            instantly.
+          <Scramble as="span" className="hud" text="[ DEMO ] CACHED SCENES" />
+          <RevealText as="h1" className="display h1" text="Watch the gap fill in" />
+          <p className="lede" data-reveal>
+            Pick a crop, press play, and watch two real scans become a sequence. Reconstructed frames are orange, real
+            scans are blue, and wherever a real scan exists you can swipe between it and the model.
           </p>
-          <p className="demo-flag">
+          <p className="demo-flag" data-reveal>
             <span className="badge neutral">CACHED, ILLUSTRATIVE</span>
-            <span className="small muted">{demo.data?.note ?? "illustrative, not an evaluation"}. For measured performance see Results.</span>
+            <span className="small muted">{demo.data?.note ?? "illustrative, not an evaluation"}. See Results for measured performance.</span>
           </p>
         </header>
 
@@ -154,108 +162,182 @@ export default function Demo() {
         {!!demo.error && <ErrorState error={demo.error} what="the demo scenes" onRetry={() => demo.refetch()} />}
 
         {demo.data && isSample && (
-          <div className="sample-strip" role="status" style={{ marginTop: "1.5rem" }}>
+          <div className="sample-chip" role="status" title="No backend found, so this shows the one demo crop recorded from it.">
             <span className="badge neutral">SAMPLE</span>
-            <p className="small">
-              No backend found, so this shows the one demo crop recorded from it. Three methods were recorded:
-              linear, Farneback and the ASTRA model.
-            </p>
+            <span className="hud">One recorded crop, 3 methods: linear, Farneback, ASTRA</span>
           </div>
         )}
+
         {demo.data && (
           <div className="demo-cards" role="group" aria-label="Demo scenes">
             {demoScenes.map((s, i) => (
-              <SceneCard key={s.scene_id + i} s={s} active={i === pick} onPick={() => setPick(i)} live={mode === "live"} />
+              <SceneCard key={s.scene_id + i} s={s} active={i === pick} onPick={() => setPick(i)} live={mode === "live"} index={i} />
             ))}
           </div>
         )}
 
         {scene && (
-          <section className="theatre" aria-label="Demo playback">
-            <div className="theatre-bar">
-              <div className="seg" role="group" aria-label="Method">
-                {methods.map((m) => (
-                  <button key={m} aria-pressed={m === method} onClick={() => setMethod(m)}>
-                    {methodLabel(m).split(" (")[0]}
-                  </button>
-                ))}
-              </div>
-              <button className="btn ghost sm" onClick={() => setPlaying((p) => !p)} aria-label={playing ? "Pause" : "Play"}>
-                {playing ? <Pause size={14} /> : <Play size={14} />} {playing ? "Pause" : "Play"}
-              </button>
-              <Link to={studioLink} className="btn sm">
-                Open in Studio
-              </Link>
-            </div>
-
-            {(region.isLoading || recon.isLoading) && <Skeleton h={420} />}
+          <section className="cine" aria-label="Demo playback">
+            {(region.isLoading || recon.isLoading) && <Skeleton h={520} />}
             {(!!region.error || !!recon.error) && <ErrorState error={region.error ?? recon.error} what="this demo scene" />}
 
             {cur && (
-              <div className="theatre-stage">
-                <figure className="t-main">
-                  <div className={`t-frame ${cur.kind}`}>
-                    <FrameImg key={`${pick}-${method}-${frame}`} src={cur.image} alt={`${cur.kind} frame ${cur.label}`} className="t-img" />
-                  </div>
-                  <figcaption>
+              <div className="cine-grid">
+                <div className="cine-main frame-panel">
+                  <div className="cine-hud">
                     <FrameBadge kind={cur.kind} />
-                    <span>{cur.r ? `${methodLabel(method)}, ${cur.label}` : cur.label}</span>
-                    {cur.r?.cached && <span className="small muted">served from cache</span>}
-                  </figcaption>
-                </figure>
-                <figure className="t-side">
-                  <div className="t-frame observed">
-                    {gt ? (
-                      <FrameImg src={gt.image} alt={`Real scan at ${utcTime(gt.timestamp_start)}`} className="t-img" />
-                    ) : (
-                      <div className="img-missing">{cur.r ? "No real scan at this t" : "Observed frame, nothing to compare"}</div>
-                    )}
+                    <span className="hud">
+                      {cur.r ? `${methodLabel(method)}, ${cur.label}` : cur.label}
+                      {clock ? `, ${utcTime(clock)}` : ""}
+                    </span>
+                    <span className="hud right">
+                      {frame + 1} / {seq.length}
+                    </span>
                   </div>
-                  <figcaption>
-                    {gt ? (
-                      <>
-                        <FrameBadge kind="observed" /> <span>Real scan, {utcTime(gt.timestamp_start)}</span>
-                      </>
-                    ) : (
-                      <span className="small muted">Ground truth appears for reconstructed frames that land on a real scan.</span>
+                  <div className={`cine-stage ${cur.kind}`}>
+                    <div className="layer" key={`${method}-${frame}`}>
+                      <FrameImg src={cur.image} alt={`${cur.kind} frame ${cur.label}`} />
+                    </div>
+                    {gt && (
+                      <div className="layer over" style={{ clipPath: `inset(0 0 0 ${swipe}%)` }}>
+                        <FrameImg src={gt.image} alt={`Real scan at ${utcTime(gt.timestamp_start)}`} />
+                      </div>
                     )}
-                  </figcaption>
-                  {cur.r?.metrics?.rmse != null && (
-                    <dl className="t-metrics">
-                      <div>
-                        <dt>RMSE</dt>
-                        <dd className="num">{fmt(cur.r.metrics.rmse)} K</dd>
-                      </div>
-                      <div>
-                        <dt>MAE</dt>
-                        <dd className="num">{fmt(cur.r.metrics.mae)} K</dd>
-                      </div>
-                      <div>
-                        <dt>SSIM</dt>
-                        <dd className="num">{fmt(cur.r.metrics.ssim, 3)}</dd>
-                      </div>
-                    </dl>
-                  )}
-                </figure>
+                    {gt && (
+                      <>
+                        <span className="swipe-rule" style={{ left: `${swipe}%` }} aria-hidden>
+                          <span className="tag left">
+                            <FrameBadge kind="reconstructed" />
+                          </span>
+                          <span className="tag right">
+                            <FrameBadge kind="observed" />
+                          </span>
+                        </span>
+                        <input
+                          className="swipe-input"
+                          type="range"
+                          min={2}
+                          max={98}
+                          value={swipe}
+                          onChange={(e) => setSwipe(Number(e.target.value))}
+                          aria-label="Swipe between the reconstruction (left) and the real scan (right)"
+                        />
+                      </>
+                    )}
+                    <span className="corner tl" aria-hidden />
+                    <span className="corner br" aria-hidden />
+                  </div>
+
+                  <div className="transport">
+                    <button className="btn sm" onClick={() => setPlaying((p) => !p)} aria-label={playing ? "Pause" : "Play"}>
+                      {playing ? <Pause size={14} /> : <Play size={14} />}
+                    </button>
+                    <div className="seg" role="group" aria-label="Speed">
+                      {[0.5, 1, 2].map((s) => (
+                        <button key={s} aria-pressed={speed === s} onClick={() => setSpeed(s)}>
+                          {s}×
+                        </button>
+                      ))}
+                    </div>
+                    <ol className="ticks" aria-label="Frames">
+                      {seq.map((f, i) => (
+                        <li key={i} style={{ left: `${f.t * 100}%` }}>
+                          <button
+                            className={`${f.kind} ${i === frame ? "cur" : ""}`}
+                            onClick={() => {
+                              setFrame(i);
+                              setPlaying(false);
+                            }}
+                            aria-label={`${f.kind} ${f.label}`}
+                          >
+                            <span className="mark" />
+                            <span className="hud">{f.kind === "observed" ? f.label : fmtT(f.t)}</span>
+                          </button>
+                        </li>
+                      ))}
+                    </ol>
+                  </div>
+                </div>
+
+                <aside className="cine-side">
+                  <div className="frame-panel side-block">
+                    <h2 className="hud">Method</h2>
+                    <ul className="m-pick">
+                      {methods.map((m) => {
+                        const rm = rankAtT.find((r) => r.m === m)?.rmse ?? null;
+                        const has = recon.data?.results.some((r) => r.method === m && !!r.image);
+                        return (
+                          <li key={m}>
+                            <button className={m === method ? "on" : ""} onClick={() => setMethod(m)} aria-pressed={m === method} disabled={!has}>
+                              <span>{methodLabel(m).split(" (")[0]}</span>
+                              <span className="num small">{!has ? "no image" : rm == null ? "" : `${fmt(rm)} K`}</span>
+                              {rm != null && rm === bestRmse && <span className="badge okb">best here</span>}
+                            </button>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </div>
+
+                  <div className="frame-panel side-block">
+                    <h2 className="hud">Score at this moment</h2>
+                    {cur.r?.metrics?.rmse != null ? (
+                      <dl className="score">
+                        <div>
+                          <dt className="hud">RMSE</dt>
+                          <dd>
+                            <CountUp key={`${method}-${frame}-r`} value={cur.r.metrics.rmse} duration={700} /> <small>K</small>
+                          </dd>
+                        </div>
+                        <div>
+                          <dt className="hud">MAE</dt>
+                          <dd className="sm">{fmt(cur.r.metrics.mae)} K</dd>
+                        </div>
+                        <div>
+                          <dt className="hud">SSIM</dt>
+                          <dd className="sm">{fmt(cur.r.metrics.ssim, 3)}</dd>
+                        </div>
+                      </dl>
+                    ) : (
+                      <p className="small muted" style={{ margin: 0 }}>
+                        {cur.r ? "No real scan was taken at this t, so there is nothing to score against." : "This is a real scan. Step to a reconstructed frame to see its score."}
+                      </p>
+                    )}
+                    {cur.r?.cached && <p className="hud" style={{ margin: "0.8rem 0 0" }}>Served from cache</p>}
+                  </div>
+
+                  <Bracket
+                    lines={[
+                      region.data ? `${utcDate(region.data.t0.timestamp_start)}, ${minutes} min gap` : "",
+                      `${region.data?.bbox_size[1] ?? ""} × ${region.data?.bbox_size[0] ?? ""} px, native, Kelvin`,
+                      <DisplayNote key="d" />,
+                    ]}
+                  />
+                  <Link to={studioLink} className="btn-bracket">
+                    Open this crop in the Studio
+                  </Link>
+                </aside>
               </div>
             )}
 
             {seq.length > 0 && (
-              <ol className="t-strip">
+              <ol className="strip">
                 {seq.map((f, i) => (
                   <li key={i}>
-                    <button className={`${f.kind} ${i === frame ? "cur" : ""}`} onClick={() => { setFrame(i); setPlaying(false); }} aria-label={`${f.kind} ${f.label}`}>
+                    <button
+                      className={`${f.kind} ${i === frame ? "cur" : ""}`}
+                      onClick={() => {
+                        setFrame(i);
+                        setPlaying(false);
+                      }}
+                      aria-label={`${f.kind} ${f.label}`}
+                    >
                       <FrameImg src={f.image} alt="" />
-                      <span className="small">{f.label}</span>
+                      <span className="hud">{f.label}</span>
                     </button>
                   </li>
                 ))}
               </ol>
-            )}
-            {recon.data && (
-              <p className="small muted">
-                <DisplayNote /> Native {recon.data.bbox_size[1]} × {recon.data.bbox_size[0]} px crop in Kelvin.
-              </p>
             )}
           </section>
         )}

@@ -190,9 +190,11 @@ export function RevealText({
   return (
     <Tag ref={ref} id={id} className={`${className ?? ""} reveal-text ${shown ? "shown" : ""}`} aria-label={text}>
       {words.map((w, i) => (
-        <span className="rt-mask" key={i} aria-hidden>
-          <span className="rt-word" style={{ transitionDelay: `${delay + i * 60}ms` }}>
-            {w}
+        <span key={i} aria-hidden>
+          <span className="rt-mask">
+            <span className="rt-word" style={{ transitionDelay: `${delay + i * 60}ms` }}>
+              {w}
+            </span>
           </span>
           {i < words.length - 1 ? " " : ""}
         </span>
