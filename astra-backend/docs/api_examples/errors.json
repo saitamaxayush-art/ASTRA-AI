@@ -1,0 +1,30 @@
+{
+  "_recorded_from": {
+    "command": "POST /region & POST /reconstruct error probes",
+    "recorded_at": "2026-12-08T11:24:51.273512+00:00"
+  },
+  "not_found_404": {
+    "status": 404,
+    "body": {
+      "detail": "\"Scene 'nonexistent_scene' not found in data/raw/manifest.json\""
+    }
+  },
+  "bbox_too_small_422": {
+    "status": 422,
+    "body": {
+      "detail": "Crop dimensions (100, 100) must be between 128 and 1024 px per side"
+    }
+  },
+  "legacy_method_422": {
+    "status": 422,
+    "body": {
+      "detail": "Method 'raft_refined' has status='legacy' and cannot run on Kelvin data: trained on per-scan-normalized 8-bit data; normalization constants not stored; not compatible with Kelvin crops."
+    }
+  },
+  "space_or_bad_pixels_422": {
+    "status": 422,
+    "body": {
+      "detail": "Requested bbox (0, 0, 256, 256) contains 65536 invalid pixel(s) in T0 scan 0."
+    }
+  }
+}

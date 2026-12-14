@@ -1,0 +1,38 @@
+# Environments & Dependencies
+.venv/
+venv/
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.env
+.env.local
+
+# Datasets, Binary Caches & Model Checkpoints (>50-100 MB)
+astra-backend/data/
+astra-backend/sample_data/
+astra-backend/checkpoints/
+astra-backend/ml/cache/
+astra-backend/ml/cache_smoke/
+astra-backend/ml/checkpoints/
+*.pth
+*.pkl
+*.dat
+*.npz
+*.nc
+*.tif
+*.tiff
+*.zip
+events.out.tfevents.*
+
+# Legacy backup template folder
+ASTRA-old-template/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/

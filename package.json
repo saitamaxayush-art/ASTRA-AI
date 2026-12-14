@@ -1,0 +1,12 @@
+{
+  "name": "astra-workspace",
+  "private": true,
+  "description": "Shortcuts so npm commands work from the ASTRA folder. The app lives in astra-frontend/.",
+  "scripts": {
+    "install:frontend": "npm --prefix astra-frontend install",
+    "dev": "npm --prefix astra-frontend run dev",
+    "dev:sample": "npm --prefix astra-frontend run dev:sample",
+    "build": "npm --prefix astra-frontend run build",
+    "preview": "npm --prefix astra-frontend run preview"
+  }
+}

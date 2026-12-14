@@ -1,0 +1,38 @@
+experiment_name: rife_astra_v2b
+
+rife:
+  version: "4.25"
+  repo_dir: "ml/third_party/rife"
+  weights_dir: "ml/third_party/rife/train_log"
+  kelvin_min: 170.0
+  kelvin_max: 340.0
+  kelvin_span: 170.0
+  pad_multiple: 64
+  scale: 1.0
+
+data:
+  train_cache: "ml/cache/train"
+  val_cache: "ml/cache/val"
+  crop_size: 256
+  min_gap_min: 20
+  max_gap_min: 60
+  val_samples: 64
+  seed: 42
+
+train:
+  batch_size: 8
+  grad_accum_steps: 2
+  lr: 2.0e-5
+  weight_decay: 1.0e-4
+  warmup_steps: 200
+  max_steps: 20000
+  eval_every: 1000
+  log_every: 20
+  patience_evals: 8
+  use_bf16: true
+
+loss:
+  l1_weight: 1.0
+  lap_weight: 0.5
+  ssim_weight: 0.1
+  grad_target_ratio: 1.5

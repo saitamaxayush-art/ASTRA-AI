@@ -1,0 +1,218 @@
+{
+  "split": "val",
+  "seed": 42,
+  "crop_size": 512,
+  "crops_per_scene": 2,
+  "crops_by_scene": {
+    "2024-01-05_00__to__2024-01-05_01": [
+      {
+        "bbox": [
+          4352,
+          2176,
+          4864,
+          2688
+        ],
+        "size": 512,
+        "variance_threshold_k2": 150.0,
+        "min_variance_k2": 225.31,
+        "mean_variance_k2": 226.835,
+        "valid_fraction": 1.0,
+        "spike_count": 0
+      },
+      {
+        "bbox": [
+          2624,
+          2048,
+          3136,
+          2560
+        ],
+        "size": 512,
+        "variance_threshold_k2": 150.0,
+        "min_variance_k2": 166.408,
+        "mean_variance_k2": 182.954,
+        "valid_fraction": 1.0,
+        "spike_count": 0
+      }
+    ],
+    "2024-04-25_09__to__2024-04-25_10": [
+      {
+        "bbox": [
+          2624,
+          2048,
+          3136,
+          2560
+        ],
+        "size": 512,
+        "variance_threshold_k2": 150.0,
+        "min_variance_k2": 229.456,
+        "mean_variance_k2": 232.743,
+        "valid_fraction": 1.0,
+        "spike_count": 0
+      },
+      {
+        "bbox": [
+          576,
+          1856,
+          1088,
+          2368
+        ],
+        "size": 512,
+        "variance_threshold_k2": 150.0,
+        "min_variance_k2": 150.063,
+        "mean_variance_k2": 162.828,
+        "valid_fraction": 1.0,
+        "spike_count": 0
+      }
+    ],
+    "2024-05-05_12__to__2024-05-05_13": [
+      {
+        "bbox": [
+          512,
+          2368,
+          1024,
+          2880
+        ],
+        "size": 512,
+        "variance_threshold_k2": 150.0,
+        "min_variance_k2": 190.436,
+        "mean_variance_k2": 191.429,
+        "valid_fraction": 1.0,
+        "spike_count": 0
+      },
+      {
+        "bbox": [
+          576,
+          1856,
+          1088,
+          2368
+        ],
+        "size": 512,
+        "variance_threshold_k2": 150.0,
+        "min_variance_k2": 379.614,
+        "mean_variance_k2": 400.984,
+        "valid_fraction": 1.0,
+        "spike_count": 0
+      }
+    ],
+    "2024-05-25_18__to__2024-05-25_19": [
+      {
+        "bbox": [
+          4608,
+          1664,
+          5120,
+          2176
+        ],
+        "size": 512,
+        "variance_threshold_k2": 150.0,
+        "min_variance_k2": 204.65,
+        "mean_variance_k2": 207.371,
+        "valid_fraction": 1.0,
+        "spike_count": 0
+      },
+      {
+        "bbox": [
+          2304,
+          1472,
+          2816,
+          1984
+        ],
+        "size": 512,
+        "variance_threshold_k2": 150.0,
+        "min_variance_k2": 177.956,
+        "mean_variance_k2": 183.458,
+        "valid_fraction": 1.0,
+        "spike_count": 0
+      }
+    ],
+    "2024-06-05_21__to__2024-06-05_22": [
+      {
+        "bbox": [
+          3904,
+          3584,
+          4416,
+          4096
+        ],
+        "size": 512,
+        "variance_threshold_k2": 150.0,
+        "min_variance_k2": 367.469,
+        "mean_variance_k2": 387.983,
+        "valid_fraction": 1.0,
+        "spike_count": 0
+      },
+      {
+        "bbox": [
+          832,
+          3968,
+          1344,
+          4480
+        ],
+        "size": 512,
+        "variance_threshold_k2": 150.0,
+        "min_variance_k2": 438.34,
+        "mean_variance_k2": 450.79,
+        "valid_fraction": 1.0,
+        "spike_count": 0
+      }
+    ],
+    "2024-07-15_09__to__2024-07-15_10": [
+      {
+        "bbox": [
+          4352,
+          2176,
+          4864,
+          2688
+        ],
+        "size": 512,
+        "variance_threshold_k2": 150.0,
+        "min_variance_k2": 352.559,
+        "mean_variance_k2": 354.967,
+        "valid_fraction": 1.0,
+        "spike_count": 0
+      },
+      {
+        "bbox": [
+          4608,
+          1664,
+          5120,
+          2176
+        ],
+        "size": 512,
+        "variance_threshold_k2": 150.0,
+        "min_variance_k2": 161.622,
+        "mean_variance_k2": 169.597,
+        "valid_fraction": 1.0,
+        "spike_count": 0
+      }
+    ],
+    "2024-08-15_18__to__2024-08-15_19": [
+      {
+        "bbox": [
+          3840,
+          2432,
+          4352,
+          2944
+        ],
+        "size": 512,
+        "variance_threshold_k2": 150.0,
+        "min_variance_k2": 203.62,
+        "mean_variance_k2": 205.832,
+        "valid_fraction": 1.0,
+        "spike_count": 0
+      },
+      {
+        "bbox": [
+          2752,
+          4480,
+          3264,
+          4992
+        ],
+        "size": 512,
+        "variance_threshold_k2": 150.0,
+        "min_variance_k2": 165.21,
+        "mean_variance_k2": 182.132,
+        "valid_fraction": 1.0,
+        "spike_count": 0
+      }
+    ]
+  }
+}
